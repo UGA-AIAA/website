@@ -12,7 +12,7 @@ python3 verify-site.py
 python3 -m http.server 4173 --directory dist --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:4173/. Serve `dist/` at the domain root; its links begin with `/`. A project-subdirectory URL such as `/website/` needs base-path adaptation. Do not assume the repository URL is a live website.
+Open http://127.0.0.1:4173/. Serve `dist/` at the domain root; its links begin with `/`. The Pages workflow uses `scripts/prepare-pages.py` to stage a separate `_site/` output with the configured base path. Source files remain compatible with root hosting.
 
 ## Editing
 
@@ -41,4 +41,8 @@ Public social embeds depend on the provider and browser settings; original-post 
 
 ## Hosting
 
-Deploy the contents of `dist/` using a static host. This import does not change the existing Google Sites draft, current host, repository visibility, DNS, or domain configuration. Site-specific hosting credentials and private configuration are deliberately excluded.
+The **Deploy website** workflow builds, validates and publishes every push to `main` through GitHub Pages. It can also be run manually from Actions. A failed build leaves the last successful deployment in place. GitHub Pages must use **GitHub Actions** as its publishing source.
+
+Google Sites embeds the deployed Pages URL on the hidden **Website redesign preview** page. Once that embed is set, future successful deployments appear there on reload without editing or republishing Google Sites. The preview is separate from the public UGA homepage; its domain and DNS stay unchanged.
+
+For another static host, publish `dist/` at the domain root. Site-specific hosting credentials and private configuration are excluded.
