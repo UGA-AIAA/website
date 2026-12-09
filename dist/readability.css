@@ -23,6 +23,10 @@ h1,h2,h3,h4,.hero h1,.page-hero h1,.ir-hero h1,.ch-hero h1 {font-family:var(--di
 .ch-system-copy li {color:#c4cdd1}
 .ch-system-copy>p:not(.ch-label),.ir-team-section p,.ir-team-section li {font-size:1rem}
 .ch-story-index {display:none}
+.leader-card {background:#1c2023;border-color:#465056;color:var(--ink)}
+.leader-card p {color:var(--muted)}
+.leader-initials {background:#30383d;color:#f0bcc7}
+.ch-systems .ch-system-links b,.ch-systems .text-link b {color:#c4cdd1}
 .section[style*="background:#e9e7e1"] {background:#1c2023!important;color:var(--ink)}
 .section[style*="background:#e9e7e1"] :is(p,li) {color:#c4cdd1}
 .model-stage {color:#20282d;color-scheme:light}
