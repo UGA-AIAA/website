@@ -19,6 +19,7 @@ for file in output.rglob('*'):
     if file.suffix == '.html':
         # Includes href/src, data-model, posters, srcset and alias redirects.
         text = re.sub(r'([\w:-]+\s*=\s*["\'])/(?!/)', lambda m: m[1] + prefix + '/', text)
+        text = re.sub(r'(srcset=["\'])(.*?)(["\'])', lambda m: m[1] + re.sub(r'(,\s*)/(?!/)', lambda n: n[1] + prefix + '/', m[2]) + m[3], text)
         text = re.sub(r'(url=)/(?!/)', lambda m: m[1] + prefix + '/', text)
     elif file.suffix == '.js':
         # Runtime model loads and dynamically selected rocket-component links.
