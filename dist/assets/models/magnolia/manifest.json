@@ -1,0 +1,42 @@
+{
+  "model": "magnolia",
+  "format": "glTF 2.0",
+  "scene": "scene.gltf.gz",
+  "sceneEncoding": "gzip",
+  "sceneCompressedBytes": 1458700,
+  "sceneDecodedBytes": 18850792,
+  "buffers": [
+    {
+      "uri": "buffer-01.bin",
+      "bytes": 9999916,
+      "sha256": "9e1bc8aca9624e57f531f44709fe4d78deaefbc4ce5d65ee7b259aa822b5ab19"
+    },
+    {
+      "uri": "buffer-02.bin",
+      "bytes": 9994828,
+      "sha256": "6f428b1f87c77c64e68d6cb6c933fac84a72539752d974fe3559467b7d1a4689"
+    },
+    {
+      "uri": "buffer-03.bin",
+      "bytes": 9660442,
+      "sha256": "6afdc29949ea313530202a91fb94533f7b827cf259ee462392dec85e8078476d"
+    }
+  ],
+  "totalAssetBytes": 31113886,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "generator": "ONSHAPE BY PTC INC, 1.219",
+  "source": {
+    "fileName": "magnolia.glb",
+    "bytes": 48500436,
+    "sha256": "790d7be2e4d023267fae094dad1348423f947b83e4d6e4febf172d8f2453b7f1"
+  },
+  "validation": {
+    "bufferViews": 20226,
+    "everyViewByteIdentical": true,
+    "unchangedSceneMeshNodeMaterialAccessorExtensions": true,
+    "gzipJsonStructureIdentical": true,
+    "fourByteAlignment": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "generation-4": {
+    "path": "/assets/photos/mission-cards/church-development-cad.webp",
+    "alt": "Complete preliminary Church rocket CAD, showing the nose, airframe and fins.",
+    "caption": "Church preliminary airframe CAD — 2027 development.",
+    "dimensions": [
+      790,
+      188
+    ],
+    "kind": "development CAD"
+  },
+  "magnolia": {
+    "path": "/assets/photos/mission-cards/magnolia-team-rocket.webp",
+    "alt": "UGA Magnolia team in red shirts holding the complete painted rocket, with a Georgia flag.",
+    "caption": "The Magnolia team with its painted competition rocket.",
+    "dimensions": [
+      1216,
+      811
+    ],
+    "kind": "photograph"
+  },
+  "cloud": {
+    "path": "/assets/photos/mission-cards/cloud-launch-field.webp",
+    "alt": "The complete Cloud rocket on an upright launch rail with five UGA team members in a field.",
+    "caption": "Cloud on its launch rail with team members.",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "kind": "photograph"
+  },
+  "updawg": {
+    "path": "/assets/photos/mission-cards/updawg-team-rocket.webp",
+    "alt": "UGA UpDawg team holding the complete red rocket in the College of Engineering lobby.",
+    "caption": "The UpDawg team with its complete red competition rocket.",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "kind": "photograph"
+  }
+}

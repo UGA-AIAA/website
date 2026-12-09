@@ -1,0 +1,200 @@
+[
+  {
+    "path": "/assets/missions/updawg-assembly.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image48.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-fins.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image52.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-manufacturing.jpg",
+    "source": "updawg-technical",
+    "embeddedImage": "image63.jpg",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-structure-fea.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image30.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-avionics-photo.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image53.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-avionics-cad.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image28.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-viper-cad.jpg",
+    "source": "updawg-technical",
+    "embeddedImage": "image38.jpg",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-mission-sequence.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image26.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-predicted-profile.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image14.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-payload-pcb.png",
+    "source": "updawg-technical",
+    "embeddedImage": "image34.png",
+    "fileId": "1GYB-kG4vD5M0kgGTuwslv32H_tOBhLEX",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-cutaway.jpg",
+    "source": "cloud-technical",
+    "embeddedImage": "image86.jpg",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-avionics-cad.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image90.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-mimic-pcb.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image1.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-impulse-cad.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image34.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-airbrakes-drawing.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image83.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-cfd-airbrakes.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image7.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-structure-fea.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image40.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-slosh-cfd.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image55.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-predicted-airbrakes.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image28.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-predicted-ballistic.png",
+    "source": "cloud-technical",
+    "embeddedImage": "image31.png",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/cloud-manufacturing.jpg",
+    "source": "cloud-technical",
+    "embeddedImage": "image87.jpg",
+    "fileId": "1iY4Wxe4f1rhDFfQ0_eDWXBq_CUNq_GOA",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Extracted without redesign from the engineering report embedded figure."
+  },
+  {
+    "path": "/assets/missions/updawg-viper.jpg",
+    "fileId": "17S62VdSd-7q4FLQn4PXCPDSgOaOiWOZQ",
+    "attribution": "UGA Rocketry / AIAA photo archive",
+    "credit": "Original VIPER payload photo"
+  },
+  {
+    "path": "/assets/missions/cloud-team.jpg",
+    "fileId": "1sstanOFxdXYv_6d0Is5z9kD7La5M0EbR",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Original embedded photo extracted from the submitted 2025 poster."
+  },
+  {
+    "path": "/assets/missions/cloud-test-launch.jpg",
+    "fileId": "1sstanOFxdXYv_6d0Is5z9kD7La5M0EbR",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Original embedded photo extracted from the submitted 2025 poster."
+  },
+  {
+    "path": "/assets/missions/cloud-mimic-hardware.jpg",
+    "fileId": "1sstanOFxdXYv_6d0Is5z9kD7La5M0EbR",
+    "attribution": "UGA Rocketry / AIAA at the University of Georgia",
+    "credit": "Original embedded photo extracted from the submitted 2025 poster."
+  },
+  {
+    "path": "/assets/missions/updawg-team.jpg",
+    "fileId": "17UXxJEBmDJqZMLinXIOi7zuVEMeJRstH",
+    "attribution": "UGA Rocketry / AIAA photo archive",
+    "credit": "Original team photograph"
+  }
+]

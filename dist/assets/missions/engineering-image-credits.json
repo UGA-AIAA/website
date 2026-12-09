@@ -1,0 +1,188 @@
+[
+  {
+    "asset": "/assets/missions/magnolia-cutaway.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 4
+  },
+  {
+    "asset": "/assets/missions/magnolia-pressure-15.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 12
+  },
+  {
+    "asset": "/assets/missions/magnolia-pressure-80.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 12
+  },
+  {
+    "asset": "/assets/missions/magnolia-mach-15.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 12
+  },
+  {
+    "asset": "/assets/missions/magnolia-mach-80.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 12
+  },
+  {
+    "asset": "/assets/missions/magnolia-avionics-cad.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 15
+  },
+  {
+    "asset": "/assets/missions/magnolia-avionics-hardware.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 15
+  },
+  {
+    "asset": "/assets/missions/magnolia-c6-block.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 16
+  },
+  {
+    "asset": "/assets/missions/magnolia-airbrakes-cad.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 20
+  },
+  {
+    "asset": "/assets/missions/magnolia-heart-cad.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 22
+  },
+  {
+    "asset": "/assets/missions/magnolia-heart-flow.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 24
+  },
+  {
+    "asset": "/assets/missions/magnolia-test-flight.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 33
+  },
+  {
+    "asset": "/assets/missions/magnolia-vehicle-drawing.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 52
+  },
+  {
+    "asset": "/assets/missions/magnolia-heart-exploded.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 62
+  },
+  {
+    "asset": "/assets/missions/magnolia-airbrakes-drawing.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 63
+  },
+  {
+    "asset": "/assets/missions/magnolia-c6-pcb.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 70
+  },
+  {
+    "asset": "/assets/missions/magnolia-g6-pcb.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Magnolia 2026 project technical report",
+    "page": 79
+  },
+  {
+    "asset": "/assets/missions/church-ascension-diagram.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 5
+  },
+  {
+    "asset": "/assets/missions/church-nozzle-flow.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 14
+  },
+  {
+    "asset": "/assets/missions/church-combustion-flow.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 15
+  },
+  {
+    "asset": "/assets/missions/church-test-stand.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 20
+  },
+  {
+    "asset": "/assets/missions/church-avionics-architecture.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 38
+  },
+  {
+    "asset": "/assets/missions/church-instrumentation.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 39
+  },
+  {
+    "asset": "/assets/missions/church-power-architecture.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 40
+  },
+  {
+    "asset": "/assets/missions/church-airframe-cad.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 49
+  },
+  {
+    "asset": "/assets/missions/church-canard-airbrake-flow.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 50
+  },
+  {
+    "asset": "/assets/missions/church-thermal-model.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 53
+  },
+  {
+    "asset": "/assets/missions/church-airbrake-revision.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 70
+  },
+  {
+    "asset": "/assets/missions/church-canard-cad.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 80
+  },
+  {
+    "asset": "/assets/missions/church-argos-concept.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 88
+  },
+  {
+    "asset": "/assets/missions/church-argos-sketch.png",
+    "credit": "UGA Rocketry student engineering",
+    "document": "Church preliminary design review, October 8, 2026",
+    "page": 89
+  }
+]

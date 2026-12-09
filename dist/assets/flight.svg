@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" fill="none">
+<defs><linearGradient id="body" x1="365" y1="300" x2="510" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#777b83"/><stop offset=".24" stop-color="#f1f0eb"/><stop offset=".6" stop-color="#b2b4b5"/><stop offset="1" stop-color="#373b40"/></linearGradient><linearGradient id="red" x1="370" y1="320" x2="497" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#7c071f"/><stop offset=".5" stop-color="#e1294b"/><stop offset="1" stop-color="#78051b"/></linearGradient><linearGradient id="plume" x1="440" y1="704" x2="440" y2="1010" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".16" stop-color="#ff946c"/><stop offset=".6" stop-color="#ba0c2f" stop-opacity=".55"/><stop offset="1" stop-color="#ba0c2f" stop-opacity="0"/></linearGradient><radialGradient id="glow"><stop stop-color="#ba0c2f" stop-opacity=".32"/><stop offset="1" stop-color="#ba0c2f" stop-opacity="0"/></radialGradient></defs>
+<circle cx="470" cy="540" r="385" fill="url(#glow)"/>
+<g stroke="#fff" stroke-opacity=".11"><circle cx="445" cy="505" r="330"/><circle cx="445" cy="505" r="250" stroke-dasharray="2 10"/><path d="M40 505h810M445 50v900"/><path d="M125 180h15m-7-7v14m588 549h15m-7-7v14"/></g>
+<g transform="rotate(24 445 500)">
+<path d="m425 709 20 301 20-301" fill="url(#plume)"/>
+<path d="M414 688h62v23h-62z" fill="#777"/><path d="M424 696h42v16h-42z" fill="#1b1e21"/>
+<path d="M406 589 352 690h54z" fill="#99102d"/><path d="M484 589 538 690h-54z" fill="#ce183b"/>
+<path d="M406 299h78v390h-78z" fill="url(#body)"/>
+<path d="M406 299c0-66 18-123 39-179 21 56 39 113 39 179Z" fill="url(#red)"/>
+<path d="M406 306h78v51h-78z" fill="url(#red)"/>
+<path d="M406 365h78m-78 92h78m-78 128h78m-78 81h78" stroke="#34363b" stroke-opacity=".7"/>
+<path d="M416 371v210M418 590v66" stroke="#fff" stroke-opacity=".75"/>
+<g fill="#25292b"><circle cx="417" cy="362" r="2"/><circle cx="473" cy="362" r="2"/><circle cx="417" cy="585" r="2"/><circle cx="473" cy="585" r="2"/></g>
+<text transform="rotate(90 445 415)" x="445" y="415" fill="#212226" font-family="Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="4">GEORGIA</text>
+<path d="M442 596h6v72h-6z" fill="#ba0c2f"/>
+</g>
+<g stroke="#b3b4b7" stroke-width="1"><path d="M550 255h180v-25"/><circle cx="550" cy="255" r="3" fill="#fff"/><path d="M359 585H122v30"/><circle cx="359" cy="585" r="3" fill="#fff"/></g>
+<g fill="#b3b4b7" font-family="monospace" font-size="12" letter-spacing="2"><text x="102" y="642">BUILT IN ATHENS, GA</text></g>
+</svg>

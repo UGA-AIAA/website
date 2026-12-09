@@ -1,0 +1,42 @@
+{
+  "model": "cloud",
+  "format": "glTF 2.0",
+  "scene": "scene.gltf.gz",
+  "sceneEncoding": "gzip",
+  "sceneCompressedBytes": 1133850,
+  "sceneDecodedBytes": 15572691,
+  "buffers": [
+    {
+      "uri": "buffer-01.bin",
+      "bytes": 9880921,
+      "sha256": "20cea7f5a126884ab6c5a15e15e4019993ccab6fbe0f1068febfc03aa655e365"
+    },
+    {
+      "uri": "buffer-02.bin",
+      "bytes": 9999152,
+      "sha256": "bcd17d1f9ae7076ae495adc2e6775797ab716f6c9fb22f2c6695d8c20e57acc2"
+    },
+    {
+      "uri": "buffer-03.bin",
+      "bytes": 5525752,
+      "sha256": "57ea20a5ac87c4df4cc72bb37f6e146ce68db649b4018348ce61c82963a1a72d"
+    }
+  ],
+  "totalAssetBytes": 26539675,
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "generator": "ONSHAPE BY PTC INC, 1.219",
+  "source": {
+    "fileName": "cloud.glb",
+    "bytes": 40967376,
+    "sha256": "948e6e2455f3a54ebd338723fe768ff20ae43b2eb955fa4723865ef4e6ce4e38"
+  },
+  "validation": {
+    "bufferViews": 17743,
+    "everyViewByteIdentical": true,
+    "unchangedSceneMeshNodeMaterialAccessorExtensions": true,
+    "gzipJsonStructureIdentical": true,
+    "fourByteAlignment": true
+  }
+}
