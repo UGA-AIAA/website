@@ -1,0 +1,926 @@
+{
+  "origin": "https://uga-aerospace-flight-lab.zippy-hyp.chatgpt.site",
+  "source_commit": "fb281b9976ee9e58af1df1b32ca2f1d113336e17",
+  "files": [
+    {
+      "path": "dist/assets/brand/aiaa-logo.jpg",
+      "bytes": 10280,
+      "sha256": "060818d2e9f2bf10d001e64b3c4ab6dd8c0877f222cbb4902bbb19e6cee73434"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-black-tight.png",
+      "bytes": 69349,
+      "sha256": "04c99e22e9dc01c0bd0e5ea29a0af8abaee40827c795c4ad95546ea4f6f126ec"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-black-web.png",
+      "bytes": 68034,
+      "sha256": "2945f37cd29fd5db25593e14cdff94efd896cddf75f3b347d4f3e22dd8f1095a"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-black.png",
+      "bytes": 265653,
+      "sha256": "49352f60022b9b0c9ea3f9bda38376bad56d941f17e0a43e53adc2451c36e268"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-reverse-tight.png",
+      "bytes": 79133,
+      "sha256": "3dbf1c487e2c339d9d426015ee59bb27aa1f6cb7a6b488cf679f21b85d5a1820"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-reverse-web.png",
+      "bytes": 78882,
+      "sha256": "2bc7333953b7b211dfe4e859bf2cff9d24c49839ca62b7521714e1c3613849cf"
+    },
+    {
+      "path": "dist/assets/brand/aiaa-uga-branch-reverse.png",
+      "bytes": 252194,
+      "sha256": "3c53af6ff83b9050d23f3f186d257cafccfe1586a0efd33ca01d889769980767"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-accurus-ribbon.png",
+      "bytes": 27582,
+      "sha256": "37d530b938ac3571d0c67444c52d5c8e0716335b1a8e754aebe49feb7334af5c"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-accurus.png",
+      "bytes": 60966,
+      "sha256": "cd1844462fa14581902fe9a05dedcdef3a266776646e5746f7827bc3eb2aa31f"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-ansys-ribbon.png",
+      "bytes": 15437,
+      "sha256": "a5cf34d1a507df586d4cb5ccf731bed2076774ce28e6a06049bef5f179c297a4"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-ansys.png",
+      "bytes": 10206,
+      "sha256": "87582b29d1afef6b237d0fec30433428ae033b0579641996da295f8491674706"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-gulfstream-ribbon.png",
+      "bytes": 62745,
+      "sha256": "1e339ecefc7c35625136d32af929e144121cf34d48242027dadb417907113d53"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-gulfstream.jpg",
+      "bytes": 29665,
+      "sha256": "6cbb49beb5bf323dc75cb44db530be2f1422bce4aec452c58651b1ff31282e0b"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-onshape-ribbon.png",
+      "bytes": 17988,
+      "sha256": "b2b425d4981534353b9b9f5dc3b858335d9513ff4ca9fac1b4444e1091f9ec17"
+    },
+    {
+      "path": "dist/assets/brand/sponsor-onshape.png",
+      "bytes": 5606,
+      "sha256": "177fdd0d19dce4f551c49011648a7d8e4f2c5210bb5e81e844d4117a9def36b5"
+    },
+    {
+      "path": "dist/assets/brand/uga-rocketry-transparent.png",
+      "bytes": 406820,
+      "sha256": "b9cae5006e24338dfb61020ee0e11fce40c76cfe68307f82c97e22b8a6058a8b"
+    },
+    {
+      "path": "dist/assets/brand/uga-rocketry-variant-1.png",
+      "bytes": 93502,
+      "sha256": "0ab7d12a67b024aa92f37489fa09bc63fb3f66032639127b42fdd2aa17325be3"
+    },
+    {
+      "path": "dist/assets/flight.svg",
+      "bytes": 2588,
+      "sha256": "f33751c2126744abf5c0b96ba6172863b59e08ab5d4606f90c9532fdce09a496"
+    },
+    {
+      "path": "dist/assets/mark.svg",
+      "bytes": 277,
+      "sha256": "e1c14f0aed1ab7b432421bc78af7adb6f935ece74570f7c9acdf40fa7eb73f6e"
+    },
+    {
+      "path": "dist/assets/missions/church-airbrake-revision.png",
+      "bytes": 69452,
+      "sha256": "faf2e57beb4f9f504caaa5ce06c5a8df8bd25c44c7dfbfb066143b4adf1b57ce"
+    },
+    {
+      "path": "dist/assets/missions/church-airframe-cad.png",
+      "bytes": 34913,
+      "sha256": "e7cd4cb9a2bc1f21a62afafd02319e04da5c572ab2d138036077a0f67348c226"
+    },
+    {
+      "path": "dist/assets/missions/church-argos-concept.png",
+      "bytes": 366716,
+      "sha256": "63bbc8199b12fd661a41cd1eb28b2c3d2522e78efa03f13ae14b45377ba297df"
+    },
+    {
+      "path": "dist/assets/missions/church-argos-sketch.png",
+      "bytes": 723614,
+      "sha256": "934fd76b01a660262e1318e69dd9f4b855438a785805cf217aa4d3c6b9658fef"
+    },
+    {
+      "path": "dist/assets/missions/church-ascension-diagram.png",
+      "bytes": 129761,
+      "sha256": "b18e1c48978c3b4a324e90fff462869aff778c3d9cace216ec59893a6bd21019"
+    },
+    {
+      "path": "dist/assets/missions/church-avionics-architecture.png",
+      "bytes": 117304,
+      "sha256": "7e46e75237b38bbf2123250eb33b2611f8bfbd1ecd63a62c9708a5bdc8fe3b55"
+    },
+    {
+      "path": "dist/assets/missions/church-canard-airbrake-flow.png",
+      "bytes": 198617,
+      "sha256": "d6299436b76ce047e2e88f14cb3ca4e9d3de0e62179a8bb0488309af97c0d05b"
+    },
+    {
+      "path": "dist/assets/missions/church-canard-cad.png",
+      "bytes": 509313,
+      "sha256": "54023b2826c0956f3a77d1bfcc932991bef615c2558a4693635cfe25c96a8c4d"
+    },
+    {
+      "path": "dist/assets/missions/church-combustion-flow.png",
+      "bytes": 108054,
+      "sha256": "16369b3338d711d7a39869697574e0a04303ad34081a7ff9326af2734530b12e"
+    },
+    {
+      "path": "dist/assets/missions/church-instrumentation.png",
+      "bytes": 120250,
+      "sha256": "d0f740ddd0d60eed491bba9774193349966e669ba9340c0bcefa0bc83fef4291"
+    },
+    {
+      "path": "dist/assets/missions/church-nozzle-flow.png",
+      "bytes": 92952,
+      "sha256": "81a38d878304949f52c8c280a3a37ddfe8d66b7eb307893912873cdf13d8e04a"
+    },
+    {
+      "path": "dist/assets/missions/church-power-architecture.png",
+      "bytes": 525627,
+      "sha256": "730ad5702c170db2b755640952e82abdc67e60316946732c4e5510e772a08a8d"
+    },
+    {
+      "path": "dist/assets/missions/church-test-stand.png",
+      "bytes": 44255,
+      "sha256": "5446c172d7e20a392a179a6ebd6c33f815d295c0ab1d326447a1d6c557a05cf6"
+    },
+    {
+      "path": "dist/assets/missions/church-thermal-model.png",
+      "bytes": 281620,
+      "sha256": "6321ddbdecf2cf0ff48cae79677ab7996a3a211552e14f731abe4d045f200d22"
+    },
+    {
+      "path": "dist/assets/missions/cloud-airbrakes-drawing.png",
+      "bytes": 370395,
+      "sha256": "1914aaacd7cd4a7f74359542beb40c429f9e9e6d87cdb3d4609caf19b008adff"
+    },
+    {
+      "path": "dist/assets/missions/cloud-avionics-cad.png",
+      "bytes": 136995,
+      "sha256": "a15c24e8a618e8318805a26842458d10184056617861d2103e88a75038acfaad"
+    },
+    {
+      "path": "dist/assets/missions/cloud-cfd-airbrakes.png",
+      "bytes": 154382,
+      "sha256": "d4c013720f922c021e647d008639980d9cacedeab4dcb9091ee0b020e9b2d06a"
+    },
+    {
+      "path": "dist/assets/missions/cloud-cutaway.jpg",
+      "bytes": 279558,
+      "sha256": "6529dac6489830fc424ac9b42dc4da03752bb5ae15275a07bdcdeeb1eacaff33"
+    },
+    {
+      "path": "dist/assets/missions/cloud-impulse-cad.png",
+      "bytes": 330291,
+      "sha256": "91fa58a3f603ca74882ee140b2bdc2da5f485255289581f8b922544aa8d90fc3"
+    },
+    {
+      "path": "dist/assets/missions/cloud-manufacturing.jpg",
+      "bytes": 595253,
+      "sha256": "690d8b4c2e2f24defb52c0dcda28156e9c33498d1826949ddee48350cb64063c"
+    },
+    {
+      "path": "dist/assets/missions/cloud-mimic-hardware.jpg",
+      "bytes": 91872,
+      "sha256": "b4800bf9b3be3771ab414e743c93fff36cecd60dab2bda6ccd3275931f01e8ab"
+    },
+    {
+      "path": "dist/assets/missions/cloud-mimic-pcb.png",
+      "bytes": 173738,
+      "sha256": "e75536e088a89c5f6b71078855ed0febef96929d05c8370f26841558f9cd2040"
+    },
+    {
+      "path": "dist/assets/missions/cloud-predicted-airbrakes.png",
+      "bytes": 105839,
+      "sha256": "1364ed053721c752640ce8316853a4762ca3997b83cce28b181d0e7a938fb14d"
+    },
+    {
+      "path": "dist/assets/missions/cloud-predicted-ballistic.png",
+      "bytes": 117803,
+      "sha256": "e52a1dda2d0a3adec356f8120a08f5d000b0ccd77018dc5971353627cfc3606e"
+    },
+    {
+      "path": "dist/assets/missions/cloud-slosh-cfd.png",
+      "bytes": 139445,
+      "sha256": "c1a4da7769bec839a78ea7940489fe5feccd6bc8ac62b43430fea408d1021096"
+    },
+    {
+      "path": "dist/assets/missions/cloud-structure-fea.png",
+      "bytes": 330322,
+      "sha256": "25aa16bdbad39c9eb617d828abc9721660313f9ba9e8ca26e9079f396a9de71c"
+    },
+    {
+      "path": "dist/assets/missions/cloud-team.jpg",
+      "bytes": 236078,
+      "sha256": "cd9a7202a7e9e73fc5b34e6c4b1973eb857c134d565a4f1db2b7a99f5d7f841e"
+    },
+    {
+      "path": "dist/assets/missions/cloud-test-launch.jpg",
+      "bytes": 20618,
+      "sha256": "651c5c3cdcbe7feab610c21067da6b08808546645d0eab9cad828fd493a81061"
+    },
+    {
+      "path": "dist/assets/missions/engineering-image-credits.json",
+      "bytes": 6060,
+      "sha256": "376674c149b0041def5d48fd97328eb107809b50880849e90343f8e3d971b80e"
+    },
+    {
+      "path": "dist/assets/missions/historical-image-credits.json",
+      "bytes": 8442,
+      "sha256": "67f930b7b7f5ddcfc51bb635ecd2f42b48dd029949d9f3c8e79f3e87297f3a7d"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-airbrakes-cad.png",
+      "bytes": 461890,
+      "sha256": "7ce19ee964c57e2fe905ed1d0f8f19f09272c15de714079fbb325aaa85ead9fb"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-airbrakes-drawing.png",
+      "bytes": 89191,
+      "sha256": "f6f0d12db542bb71ae19d9d8e37fa6fc9877f7661b8ae6ff277fe213fd633387"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-avionics-cad.png",
+      "bytes": 504263,
+      "sha256": "22d774981c8090fe4de56c6b57ce4f74fb83c9d13a4d005d7ed7f3407c8e0fd8"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-avionics-hardware.png",
+      "bytes": 1081850,
+      "sha256": "3289ce5525af17ca3fcc5237c182ef841cd77dc2e54dd6ad7b29d968edc3e300"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-c6-block.png",
+      "bytes": 107771,
+      "sha256": "418f91b405410224995330922831e29feb83ac016d6168d989ea2cdfbbc50c24"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-c6-pcb.png",
+      "bytes": 250369,
+      "sha256": "187223490e063de6050277363f0cacc981f0c42fa77543ad363cc2f2f13c6f4e"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-cutaway.png",
+      "bytes": 202503,
+      "sha256": "0c4f057bec1f75231bb9b57d3ad2c5f2f5a75bc7e9c9839c991977f75d0f3739"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-g6-pcb.png",
+      "bytes": 117107,
+      "sha256": "19fcac44ad363213c7c75dbf25767a160fdf72bf282c82e935871b281cb53be3"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-heart-cad.png",
+      "bytes": 216625,
+      "sha256": "8f694c29f6ff84343dd077521c49fa4276facaf1c2412125ce90a65138926d53"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-heart-exploded.png",
+      "bytes": 78544,
+      "sha256": "657c89a5aaba5f3feadf121ec61ea6c992bbe8ad730fcd8314aae53eb664089f"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-heart-flow.png",
+      "bytes": 48022,
+      "sha256": "fb23abfc7764359daabace632bfba34e63012986d8164ad749fc2ba84dd3ed1b"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-mach-15.png",
+      "bytes": 242479,
+      "sha256": "9c0ac5da007d71df07c359f4f3cafefa5a10cae6003bbe7a2da1c746884c11ad"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-mach-80.png",
+      "bytes": 373057,
+      "sha256": "ffb1c4a15f9637a72b6a6f7960139e161fa61082e9eee0d96b81018a158ac131"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-pressure-15.png",
+      "bytes": 203588,
+      "sha256": "84be9fcfa44d7e625204504d81e18c7d2475b7407030cb8dde5e4a24da13e23a"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-pressure-80.png",
+      "bytes": 309247,
+      "sha256": "9844b2dae9f8d2414a5ddc6568355734586cbe62f1a9c77af92b443b5bfb0a49"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-test-flight.png",
+      "bytes": 224926,
+      "sha256": "8250dc5d043f368ca9c0aead9eef95f729983668fa68d5162cb3965c93aabb89"
+    },
+    {
+      "path": "dist/assets/missions/magnolia-vehicle-drawing.png",
+      "bytes": 54280,
+      "sha256": "0197205a9a3aa78ebbdad099d595467bf797e4e7b08b382f98229a5b4c6cbccb"
+    },
+    {
+      "path": "dist/assets/missions/updawg-assembly.png",
+      "bytes": 213962,
+      "sha256": "31427ee40d8ecfc8f2da2f06dbeb2e363afdc679f2ab3960f757d2d18e5ae239"
+    },
+    {
+      "path": "dist/assets/missions/updawg-avionics-cad.png",
+      "bytes": 340813,
+      "sha256": "7dcfc9203490e7cdc98ac7dc89f67e7d83f191904c901bd750b0dbb59251dc6f"
+    },
+    {
+      "path": "dist/assets/missions/updawg-avionics-photo.png",
+      "bytes": 2023890,
+      "sha256": "b81bcc48abf006b0eb171ee518c7796fe80f9eebed1dad657560bfea0a8a4408"
+    },
+    {
+      "path": "dist/assets/missions/updawg-fins.png",
+      "bytes": 1995346,
+      "sha256": "05fa2a81b2a16fa03056ff4aee586d0d58fdff1702f88c247f14704b4304a55b"
+    },
+    {
+      "path": "dist/assets/missions/updawg-flight-data.json",
+      "bytes": 6019,
+      "sha256": "958dc500d94810ae94cbf5235e9cc1191e6ee6c7483246ca97aa2b6b59c947a1"
+    },
+    {
+      "path": "dist/assets/missions/updawg-manufacturing.jpg",
+      "bytes": 1227410,
+      "sha256": "7314df3bb549eb848a8afcbb583224f8a7024f2e3de6332204f2ea02fa595ead"
+    },
+    {
+      "path": "dist/assets/missions/updawg-mission-sequence.png",
+      "bytes": 457805,
+      "sha256": "64ee4e2c4307dac5bd4fe0f2c73713dcceef61b27675086d63325253f1bcb4bb"
+    },
+    {
+      "path": "dist/assets/missions/updawg-payload-pcb.png",
+      "bytes": 330136,
+      "sha256": "9e769a3e5692f5c5c9e395776fb21e24cc178294dc72e0bec72f7c112a2651be"
+    },
+    {
+      "path": "dist/assets/missions/updawg-predicted-profile.png",
+      "bytes": 48677,
+      "sha256": "888cf33cbec3d740c43637cff69e54f3c9ff5f1737e37c1b5bfa8e17f2775ee2"
+    },
+    {
+      "path": "dist/assets/missions/updawg-structure-fea.png",
+      "bytes": 147775,
+      "sha256": "a91edc71f616a29a03614e9d87ca1cc442b9778272d47b8dad27628397d1dbce"
+    },
+    {
+      "path": "dist/assets/missions/updawg-team.jpg",
+      "bytes": 73048,
+      "sha256": "467932f46abca98f32065d5c6efc74ed06408d31060c4a634bd8fb2d0f77fa76"
+    },
+    {
+      "path": "dist/assets/missions/updawg-viper-cad.jpg",
+      "bytes": 57131,
+      "sha256": "0169cd8dc5f076d32e7617889544f9a339fb24d6938953ee2556ac7272f64f31"
+    },
+    {
+      "path": "dist/assets/missions/updawg-viper.jpg",
+      "bytes": 146921,
+      "sha256": "5eb35e506ed6775d09fc087f80e0349188758c0c1b56c41ae4d4ad56310366a2"
+    },
+    {
+      "path": "dist/assets/models/cloud/buffer-01.bin.gz",
+      "bytes": 3540020,
+      "sha256": "e2bff042873f675e55df3c5fe0d4f4390d3c514482006754328a38599c67ef85"
+    },
+    {
+      "path": "dist/assets/models/cloud/buffer-02.bin.gz",
+      "bytes": 4256013,
+      "sha256": "9f264d895c5e663b83600589ba7988dc1cca7ee72efeafbaa888b3adfdb8ad3a"
+    },
+    {
+      "path": "dist/assets/models/cloud/buffer-03.bin.gz",
+      "bytes": 2858100,
+      "sha256": "8a06dd872db4dfc768844bbdef2daa463a066a82fbcf1fbea7ed41d8997ccb09"
+    },
+    {
+      "path": "dist/assets/models/cloud/manifest.json",
+      "bytes": 1147,
+      "sha256": "5db515a74a4b9cfb5aafcb80f754e28560b9113ad65247f293cd54e6be54b110"
+    },
+    {
+      "path": "dist/assets/models/cloud/scene.gltf.gz",
+      "bytes": 1133850,
+      "sha256": "7304067557c4137a716943d0f46134bb4faafe80b38f4bd23c7b3ab55d3382be"
+    },
+    {
+      "path": "dist/assets/models/magnolia/buffer-01.bin.gz",
+      "bytes": 3679406,
+      "sha256": "f00ed1caced4a7d92a3255fc8410d301307b3053a52dd21f8f9ba101af2304d7"
+    },
+    {
+      "path": "dist/assets/models/magnolia/buffer-02.bin.gz",
+      "bytes": 4756645,
+      "sha256": "ec12fe7dcb136d202cd3f66d89e0ab76d66b3c08a834ccd4826c7f25e8c52d02"
+    },
+    {
+      "path": "dist/assets/models/magnolia/buffer-03.bin.gz",
+      "bytes": 5117730,
+      "sha256": "00349e066bf4a30b1d0de9ccca644cb5a0a55155d92f36c561e781a1a6365327"
+    },
+    {
+      "path": "dist/assets/models/magnolia/manifest.json",
+      "bytes": 1153,
+      "sha256": "99354a77472f3d470dade970a72c868294a0475a02cc03ef89f17ba7d1ba76d8"
+    },
+    {
+      "path": "dist/assets/models/magnolia/scene.gltf.gz",
+      "bytes": 1458700,
+      "sha256": "7f1bf73bea93c087f4d76c252dfddc6bd5a2bda68a411e26bcd7664ccaff4ebe"
+    },
+    {
+      "path": "dist/assets/photos/advanced/airframe-fitting.webp",
+      "bytes": 128410,
+      "sha256": "cc6eb2394f93612ffdf0e8b0690e7853c2f3c660b8ac0e43397cb3418b8dcaa4"
+    },
+    {
+      "path": "dist/assets/photos/advanced/completed-rocket-angle.webp",
+      "bytes": 139682,
+      "sha256": "33bdeb87c402cf2a70ea8e5299c430dc8cb53f76c90fa47caa244ce9d566ab41"
+    },
+    {
+      "path": "dist/assets/photos/advanced/completed-rocket.webp",
+      "bytes": 173598,
+      "sha256": "6ed558cc1156f839ab0d6e1f3c1f7f1a12c4c0b7e37d27378f936bd5b9fc31c2"
+    },
+    {
+      "path": "dist/assets/photos/advanced/fin-joint-detail.webp",
+      "bytes": 46368,
+      "sha256": "4fcd175d9176497305b13649c99e5077dd0220b5b00e1765f62e52cfe4be5a44"
+    },
+    {
+      "path": "dist/assets/photos/advanced/fin-masking.webp",
+      "bytes": 138252,
+      "sha256": "6a41b97c584de17848de8be9e4f027480abc4c82b3ac437fe95377034966348e"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/dbf-team-driftmier-1280.webp",
+      "bytes": 209882,
+      "sha256": "5e7521d21a30de1e14853a1ea7e8dce911166eccb61fb97f2799202e57b11672"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/dbf-team-driftmier-640.webp",
+      "bytes": 66520,
+      "sha256": "29ee6a69fa444ee591830c509bb3bffcb7d98029ed166e286bb9bde155614b09"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/dbf-team-driftmier.webp",
+      "bytes": 228936,
+      "sha256": "588b229061a9153608660d1ea6adf3095cf2910ad1af62c7a1b84403eaf255d9"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/dbf-team-field.webp",
+      "bytes": 179624,
+      "sha256": "0cd0ff602184ce9bd2847c7a507a3903b6bbfcc380917c5207943aa3cda37e3f"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/rc-planes-1.webp",
+      "bytes": 92236,
+      "sha256": "314d01a6d4762ceb8ef08d8eafbcd3f4db9533841ab45c231150cf832499e393"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/rc-planes-2.webp",
+      "bytes": 124094,
+      "sha256": "290f1bf6c0933128e3788ff5b575e4ed0b223462688481e4af63ebd3493b512d"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/rc-planes-3.webp",
+      "bytes": 104064,
+      "sha256": "8169b998bda48bd0b50f8d63060e2c219bc060bbf449ad29f47475edfaebd7f3"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/rc-planes-4.webp",
+      "bytes": 143010,
+      "sha256": "6db376c3614d11cd1df525f9e25f8515e554afa1791e19bea304cf7c7b4c973b"
+    },
+    {
+      "path": "dist/assets/photos/aircraft/rc-planes-5.webp",
+      "bytes": 112224,
+      "sha256": "232865a2606788063ab296383c1720cd9c245d645dccf3d15e952ab18729bc81"
+    },
+    {
+      "path": "dist/assets/photos/beginner/airframe-assembly.webp",
+      "bytes": 101770,
+      "sha256": "996a2725d98312132100dae12517ba66933d34ff0fdb1d773fce8ce10956c41b"
+    },
+    {
+      "path": "dist/assets/photos/beginner/airframe-teamwork.webp",
+      "bytes": 125694,
+      "sha256": "4304629d57997ae4cc45e2479ff9358574bb08b38b3414344e4f2206d7961a7c"
+    },
+    {
+      "path": "dist/assets/photos/beginner/assembly-bench.webp",
+      "bytes": 116794,
+      "sha256": "afb66b9be80dd74408b011e5f7afd10f8913139389b593b835bf8bc18e511aa5"
+    },
+    {
+      "path": "dist/assets/photos/beginner/build-session.webp",
+      "bytes": 139258,
+      "sha256": "c7323583c7e68144221cd2dc6b718efc09b75d1b4e4537d80f4827d4d17240b3"
+    },
+    {
+      "path": "dist/assets/photos/beginner/centering-ring-fit.webp",
+      "bytes": 50326,
+      "sha256": "4dfacd081507b48b0717af0b5b19c650c28183bef6be4a78fa9a151ddff824e4"
+    },
+    {
+      "path": "dist/assets/photos/beginner/component-preparation.webp",
+      "bytes": 100804,
+      "sha256": "da034bcbcb472ae9622af6fa47f76e8b2827ed9f3de9db09e4fe3ac8a8665e30"
+    },
+    {
+      "path": "dist/assets/photos/beginner/epoxy-workshop.webp",
+      "bytes": 46218,
+      "sha256": "ae220473cf4d51ddcac3e04f80cccb185e026f8b41d14b2de2e2fc545076f80f"
+    },
+    {
+      "path": "dist/assets/photos/beginner/fin-alignment.webp",
+      "bytes": 47876,
+      "sha256": "31c775b6494ae6c39192d23e801fa1ec913d5c0de303a159bcf8eefc1fbebc0d"
+    },
+    {
+      "path": "dist/assets/photos/beginner/finished-rockets.webp",
+      "bytes": 92640,
+      "sha256": "50955c52e9a9eef69d129b36e4725f5db3d7be1ee23321d588a2786a2a485029"
+    },
+    {
+      "path": "dist/assets/photos/beginner/guided-workbench.webp",
+      "bytes": 147844,
+      "sha256": "553ca2eaae00b51f9c19931e907eb2c81c69d0a0a67a357586265313eca596ea"
+    },
+    {
+      "path": "dist/assets/photos/beginner/hands-on-build.webp",
+      "bytes": 92458,
+      "sha256": "270cbc5c8c59c2cd09bd773be28941e8f261a4e01194ba64f73539df9f96f0fe"
+    },
+    {
+      "path": "dist/assets/photos/beginner/lab-build-overview.webp",
+      "bytes": 115288,
+      "sha256": "ffe275000c24429bc9178e3510b90fffecf47830390f82d223226542105bbc08"
+    },
+    {
+      "path": "dist/assets/photos/beginner/launch-field-group.webp",
+      "bytes": 293464,
+      "sha256": "5300a155ed0203fee37849b3576b43def37975b1244eed4f3bedb89ba43eb1d0"
+    },
+    {
+      "path": "dist/assets/photos/beginner/launch-field-ready.webp",
+      "bytes": 138022,
+      "sha256": "73da04b55323b794dddc824bf257ddadd8997e88bf2effffdf17b8337fbd937a"
+    },
+    {
+      "path": "dist/assets/photos/beginner/launch-rail-check.webp",
+      "bytes": 247384,
+      "sha256": "e0146154f32b25d2a50d27e20e98b2f08d1a0496bf1df56f1f0f3ed8f2572c41"
+    },
+    {
+      "path": "dist/assets/photos/beginner/launch-rail-preparation.webp",
+      "bytes": 185344,
+      "sha256": "a1da5e16f36e610cf19c8b7c1f5420af2bf14340489f79657e3886927d4c5134"
+    },
+    {
+      "path": "dist/assets/photos/beginner/launch-setup.webp",
+      "bytes": 356476,
+      "sha256": "5595b2f0091211cbc92f2f2dd736b87ca5ee908bee41989866a2fcca4606c99b"
+    },
+    {
+      "path": "dist/assets/photos/beginner/rocket-assembly.webp",
+      "bytes": 128490,
+      "sha256": "f188aead86eb4d38f4d7408ebab01ec63c457e09c816d12044d9ee91d812ea45"
+    },
+    {
+      "path": "dist/assets/photos/beginner/rocket-field-portrait.webp",
+      "bytes": 169926,
+      "sha256": "5b388e301f0fce0d785eb75b00bbb28924749776078329bd2679f1e86a1c5d75"
+    },
+    {
+      "path": "dist/assets/photos/beginner/rocket-outdoors.webp",
+      "bytes": 95482,
+      "sha256": "5de8a6310fec1351edda6c8741d41ff3670f606b423ed5448ab5ca77b9ea0e4f"
+    },
+    {
+      "path": "dist/assets/photos/beginner/team-workshop.webp",
+      "bytes": 146040,
+      "sha256": "725650ea57eadf691b08d7f3b2ece6b414220ad2b3183cb1e14dca16bf26b91b"
+    },
+    {
+      "path": "dist/assets/photos/beginner/tube-inspection.webp",
+      "bytes": 87178,
+      "sha256": "2a68fadac8e8be5b37778478fd5bf87a7f5359891c8c5bf1201a914d88af728f"
+    },
+    {
+      "path": "dist/assets/photos/beginner/workbench-check.webp",
+      "bytes": 101908,
+      "sha256": "aa33befd37805fceb047413ad70393d329b45f671ac90dce2a83737e12313da0"
+    },
+    {
+      "path": "dist/assets/photos/beginner/workshop-collaboration.webp",
+      "bytes": 143886,
+      "sha256": "da59c246f4633f94783d2dc6a8c942edb45877d2c55bd75c292b2537350ca2e7"
+    },
+    {
+      "path": "dist/assets/photos/beginner/workshop-conversation.webp",
+      "bytes": 119996,
+      "sha256": "25a0992d4775d061e50bdbbf91b0f977c3f2dfb278628079543e1bfd69bfb63d"
+    },
+    {
+      "path": "dist/assets/photos/beginner/workshop-wide.webp",
+      "bytes": 142776,
+      "sha256": "af62addea602f943d8cd243010462448950bd849ce9d3dbaa7266ad35f633b4b"
+    },
+    {
+      "path": "dist/assets/photos/beginner-rocketry-cohort.jpg",
+      "bytes": 500826,
+      "sha256": "8bda4465c2582292d40bb3774a6afa902814f3a38e6e2707f9dd42467a1498c2"
+    },
+    {
+      "path": "dist/assets/photos/beginner-rocketry-cohort.webp",
+      "bytes": 93690,
+      "sha256": "9d808ba64979ab47485c3ab273a9a537607010b91f8a7b17ef3bde6dfa358ad7"
+    },
+    {
+      "path": "dist/assets/photos/community/aiaa-lab-interior.webp",
+      "bytes": 271482,
+      "sha256": "39603ff90aab854850304991bf3398e7dfbdc63314c672f6a17e7fa838043cd7"
+    },
+    {
+      "path": "dist/assets/photos/community/community-social-1.webp",
+      "bytes": 139474,
+      "sha256": "6f8fcf1f92c542a47d2f79a3eb9079f121f9fe4e5af43c47cf92d79ca0132bfd"
+    },
+    {
+      "path": "dist/assets/photos/community/community-social-3.webp",
+      "bytes": 139242,
+      "sha256": "ceb8af6e7127adf17d43db24eb204b7b12113ee7d0312f3f9fc80e97fc795123"
+    },
+    {
+      "path": "dist/assets/photos/community/engagement-fair-2.webp",
+      "bytes": 504954,
+      "sha256": "c10a2f4f5c0c56fc8555aaabcae0b63cf522692d86f845a721deeb1506db8e48"
+    },
+    {
+      "path": "dist/assets/photos/community/engagement-fair-3.webp",
+      "bytes": 271784,
+      "sha256": "fe0b613524e7d82bf62820e4d1be9c47988f19d9b78d721a18b10b4e0a619817"
+    },
+    {
+      "path": "dist/assets/photos/community/general-meeting-1.webp",
+      "bytes": 205126,
+      "sha256": "bcb86f5bb9ea92bd9b525b0d473741afab7810a04077e97e8009e37de1b13b99"
+    },
+    {
+      "path": "dist/assets/photos/community/general-meeting-2.webp",
+      "bytes": 155578,
+      "sha256": "7718d0f9cd6bfd1c90a8fdcf9e899f19fa6897f22ef6cde703fa29b42dbdc0a8"
+    },
+    {
+      "path": "dist/assets/photos/community/general-meeting-3.webp",
+      "bytes": 260574,
+      "sha256": "24521e57630acfcfce297a3d51844f8711a99e43720472daab1ceeefec332b7e"
+    },
+    {
+      "path": "dist/assets/photos/community/hermeus-industry-tour-1280.webp",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dist/assets/photos/community/hermeus-industry-tour-640.webp",
+      "bytes": 75776,
+      "sha256": "1a79db28cd81f64f3213e3f5d236fb8377b329022241ced10a0f843be942bb92"
+    },
+    {
+      "path": "dist/assets/photos/community/hermeus-industry-tour.webp",
+      "bytes": 334860,
+      "sha256": "97a05ef649a355d856e79733086286eae44c93456beaaf19af2be4a4b7e2b0fa"
+    },
+    {
+      "path": "dist/assets/photos/community/meeting-workshop-1.webp",
+      "bytes": 47852,
+      "sha256": "8680862afe7b0d44141eec6b223015d836a919ea0315d3436725d5d767844088"
+    },
+    {
+      "path": "dist/assets/photos/community/meeting-workshop-2.webp",
+      "bytes": 50584,
+      "sha256": "bdd6f27a59d9c9400502825fe18e9a08d02b31e441408e9bb39c82688d6f3230"
+    },
+    {
+      "path": "dist/assets/photos/community/meeting-workshop-3.webp",
+      "bytes": 88960,
+      "sha256": "c916e5412ee3f174bcc6506d8797deba9fe9d354a5fba56f937085d3f51f6303"
+    },
+    {
+      "path": "dist/assets/photos/community/research-conference-presentation.webp",
+      "bytes": 184022,
+      "sha256": "113b7fab8b359dc3a8888e6c5648bbb2d9a710b4d563bfd761ec8fec18e37c9a"
+    },
+    {
+      "path": "dist/assets/photos/irec-simulations.webp",
+      "bytes": 106750,
+      "sha256": "cc84edb6f4fbde1905ef36a30414a88e7b43e1c30c136ec7ee260d66d62e5804"
+    },
+    {
+      "path": "dist/assets/photos/irec-structures-cfd.png",
+      "bytes": 269696,
+      "sha256": "0972ddca4d1d32b292b58b5b54d550d0fff23c30999bef81ed57a493b42ef5fe"
+    },
+    {
+      "path": "dist/assets/photos/leadership/arjun-surve.webp",
+      "bytes": 36352,
+      "sha256": "08c7bcbc71f12029950b5089553bffcb57818db063ef850c6ee6e1e59a75218b"
+    },
+    {
+      "path": "dist/assets/photos/leadership/gavin-pachon.webp",
+      "bytes": 100654,
+      "sha256": "68892bee209c6dfd2bb8d607e5ef8d3fd52c9c77ad82b53cf8d41af0690757c2"
+    },
+    {
+      "path": "dist/assets/photos/leadership/matthew-emde.webp",
+      "bytes": 38192,
+      "sha256": "c8fd8d87cfa6ce9dd6775dcff477f70f4d036db118718aac12f7d7ac4260753d"
+    },
+    {
+      "path": "dist/assets/photos/leadership/nina-adrianza.webp",
+      "bytes": 31674,
+      "sha256": "f04bba3df1c9c7ccc24334460ddba91538a05aadc7528b8a69ecab8f9e0e154e"
+    },
+    {
+      "path": "dist/assets/photos/leadership/rishab-thiyagarajan.webp",
+      "bytes": 166184,
+      "sha256": "a38eefbb8f430bf9a6bd4c34be64df21b567d31901d80029fa7165fc781f59bb"
+    },
+    {
+      "path": "dist/assets/photos/leadership/roan-cerny.webp",
+      "bytes": 21586,
+      "sha256": "39b495d83daae5809a1224efa83174bd91c9bff35339edb456cb5c247f2e7d9a"
+    },
+    {
+      "path": "dist/assets/photos/leadership/sony-muppiri.webp",
+      "bytes": 49344,
+      "sha256": "ab677e10b3dae4bfadc5e99faebc468e503c14d6d695263086835b5b63c882da"
+    },
+    {
+      "path": "dist/assets/photos/leadership/will-wright.webp",
+      "bytes": 49498,
+      "sha256": "d81185a46f0444ba37f399f6ef3de75316445e9835f29ebf0375de215d65b754"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-airbrakes.jpg",
+      "bytes": 369583,
+      "sha256": "ee237a31b85710c8cf95848550fa26a064d18dcf1bf0727feac020db2ba64236"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-airbrakes.webp",
+      "bytes": 178266,
+      "sha256": "a4609f8b30fcf429b1a459fee2b89b2c3b62c280709859b3399aa23f7f5aa80f"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-closeup.jpg",
+      "bytes": 255105,
+      "sha256": "4b545088dd2549cb7282e60a01d43a0c6f5a1543b411b91671c6469551d0eb5c"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-closeup.webp",
+      "bytes": 134904,
+      "sha256": "552da5715b041050aa8b88e607b3dd3084cdb4f6281d1dfb329bed36ea3a703a"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-crew.jpg",
+      "bytes": 290348,
+      "sha256": "e79e3ae763c83b7bbb675d3e66143fcaa76a5ff159a84b01a6db809f0be063f0"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-crew.webp",
+      "bytes": 152204,
+      "sha256": "4c1a3249652368c2d3896044a124149c73637062bbf58a2d0d2095291ff31878"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-field-carry-1280.webp",
+      "bytes": 242558,
+      "sha256": "5eea71dc4b3ba6cc76d6e2f610f3f3fcba15f20304dc2878f692e6b125c2e287"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-field-carry-640.webp",
+      "bytes": 92138,
+      "sha256": "b45b52c4c9c2c69791d9e021f32418b2bd5679cc67252c31ac30221867c8edbe"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-field-carry.jpg",
+      "bytes": 2758501,
+      "sha256": "464a2be88f4d56a5e989263cfe32e3045ec91e58833ff686da9b831b5bd0c68c"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-heart-valve.png",
+      "bytes": 21349,
+      "sha256": "69d93fbfe0053ec0aaf3d49a7c2d68975df026957f6afb39bd9f34bed3f8d531"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-payload.png",
+      "bytes": 52911,
+      "sha256": "c61110c5e4850ddde41e6059eff8a9c0172d6cb92c57dd974a0635559b91cb6e"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-preparation.jpg",
+      "bytes": 365289,
+      "sha256": "8d699a5fbb517018b567bd0a61d42e426802cdd565e6f41475cdd484c50fcf2d"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-preparation.webp",
+      "bytes": 203134,
+      "sha256": "e6a0bdfdbd9eda56571be58ceedeadd0ba6f2ff80414139ccd43778b012d1dbc"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-team.jpg",
+      "bytes": 113771,
+      "sha256": "e8d2dae45b175c4c87eca129acbe58af2f0842798ffcefd38e34eb398abd8f8d"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-team.webp",
+      "bytes": 106340,
+      "sha256": "eed8885960f84cd0912cde7ebdbd9a12540e37edf588721e1da6cc1efef63f32"
+    },
+    {
+      "path": "dist/assets/photos/magnolia-vehicle.png",
+      "bytes": 19799,
+      "sha256": "702617fd2726aadab49d96262078565ab5b3a25002e7ac1002e3a713255fbe4a"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/church-development-cad.webp",
+      "bytes": 4394,
+      "sha256": "53df93df5111e23515c75ced5e9e793cf13cb041941abb09067f60ef4cd27bdf"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/cloud-launch-field.webp",
+      "bytes": 339156,
+      "sha256": "116c05e01fe52960ad4a92cdbb6418b09649a09fea6f7dfd92b7f67f56dcc00e"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/cloud-team-rocket.webp",
+      "bytes": 188010,
+      "sha256": "9166ffa934a5a83cc1eab590ea9325f21b06dc99ba2a949d1ea1c52b3ec1ba71"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/image-credits.json",
+      "bytes": 1348,
+      "sha256": "764be11f4b441bd235c5cafba481e93e767776322e55fd53e269272ae2e308d7"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/magnolia-team-rocket-640.webp",
+      "bytes": 45478,
+      "sha256": "f0407ed6ba4dd5d7ea345dafd9f0b311d5ebea6986a55cc0c51f37810da0a4e7"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/magnolia-team-rocket.webp",
+      "bytes": 120416,
+      "sha256": "fdc4c96d61d69e7c1d01e6e3412dd7d5da11da8f2fa75979139bfc4bc0bdcc30"
+    },
+    {
+      "path": "dist/assets/photos/mission-cards/updawg-team-rocket.webp",
+      "bytes": 303780,
+      "sha256": "d214678e4960a7d114fce6252997ec471894194bbe0cd4cec797adf3a963d5da"
+    },
+    {
+      "path": "dist/assets/photos/uga-launch-field.jpg",
+      "bytes": 215195,
+      "sha256": "7a93f37c7ef08efd054d65e82026fd222f257c288fab139f6b128c6db509d9cc"
+    },
+    {
+      "path": "dist/assets/photos/uga-launch-field.webp",
+      "bytes": 98668,
+      "sha256": "d4c8455c6eb656b215d928cb7a9c270b579a7471add069f19364b95cd6db7521"
+    },
+    {
+      "path": "dist/assets/photos/updawg-vehicle.png",
+      "bytes": 17792,
+      "sha256": "1cd6091757efde7e3c98d2ecbe81e965188359fe111011ee321d846472d0ecf3"
+    },
+    {
+      "path": "dist/assets/vendor/model-viewer-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "dist/assets/vendor/model-viewer.min.js",
+      "bytes": 1069272,
+      "sha256": "18b2e711035aa4705ee281530a55dc2338ff05eed3d70ae16d54105282a75ed5"
+    }
+  ]
+}

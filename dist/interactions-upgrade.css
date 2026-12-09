@@ -1,0 +1,12 @@
+/* SVG transforms pivot at documented illustration coordinates, never at the vehicle center. */
+.subsystem-motion-controls { margin-top: 20px; }
+.motion-demo { min-height: 44px; padding: 10px 16px; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 600; }
+.motion-demo:hover { background: var(--red); border-color: var(--red); }
+.motion-demo-note, .motion-demo-status { font-size: 11px; color: var(--muted); margin: 10px 0 0; }
+.motion-demo-status:empty { display: none; }
+.interactive-exhaust { transform-box: view-box; transform-origin: 45px 210px; }
+.exhaust-running .interactive-exhaust { animation: uga-exhaust-pulse .62s ease-in-out infinite alternate; }
+.exhaust-static .interactive-exhaust { fill: #d84a22; }
+@keyframes uga-exhaust-pulse { 0% { transform: scale(.92,.72); fill: #ba0c2f; } 55% { transform: scale(1.08,1.02); fill: #dc5829; } 100% { transform: scale(.96,1.2); fill: #d43829; } }
+.no-motion .interactive-exhaust { animation: none !important; transform: none !important; }
+@media (prefers-reduced-motion: reduce) { .interactive-exhaust { animation: none !important; transform: none !important; } }
