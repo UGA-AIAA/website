@@ -67,3 +67,6 @@ if(typeof document!=='undefined'){
   document.addEventListener('visibilitychange',arm);new IntersectionObserver(es=>{visible=es[0].isIntersecting;arm()},{threshold:.2}).observe(gallery);
  });
 }
+
+// Load Instagram only on pages that contain its profile embed.
+if(typeof document!=="undefined"&&document.querySelector(".instagram-media")){const script=document.createElement("script");script.src="https://www.instagram.com/embed.js";script.async=true;document.head.append(script);}

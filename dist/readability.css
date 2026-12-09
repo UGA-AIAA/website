@@ -1,0 +1,44 @@
+/* Shared typography and contrast for the dark presentation theme. */
+:root, .irec-page, .church-page {
+  --body: 'IBM Plex Sans', sans-serif;
+  --display: 'IBM Plex Sans Condensed', sans-serif;
+  --mono: 'IBM Plex Sans', sans-serif;
+  --ink: #edf0ed;
+  --muted: #b7bfc3;
+}
+body, button, input, select, textarea {font-family:var(--body)}
+body {font-size:1rem;line-height:1.75}
+h1,h2,h3,h4,.hero h1,.page-hero h1,.ir-hero h1,.ch-hero h1 {font-family:var(--display);letter-spacing:-.02em}
+.site-header nav,.nav-submenu a,.footer-grid a {font-size:.9375rem!important}
+.study-bar,.eyebrow,.ir-label,.ch-label,.card-tag,.breadcrumbs,.footer-bottom {font-size:.8125rem!important}
+.eyebrow,.ir-label,.ch-label {letter-spacing:.075em}
+.button,.text-link,.sibling-tabs,.filmstrip-controls button {font-size:.9375rem}
+.program-card p,.quick-card p,.article p,.article li,.aside p,.design-list p,.research-card p {font-size:1rem}
+.technical-figure figcaption,.photo-card figcaption,.photo-lead figcaption,.mission-gallery figcaption,.explore-note,.flight-directory small,.flight-index,.flight-slide figcaption,.home-team-photo figcaption {font-size:.875rem;line-height:1.65}
+.section-head p,.hero-intro,.page-hero p.intro {font-size:1rem}
+.ir-team-section,.ch-systems {color:var(--ink);--ch-accent:#efabb8;--ch-line:#596166}
+.ir-team-section .ir-label,.ch-systems .ch-label,.ch-system-links a span {color:#efabb8}
+.ir-team-section .ir-heading>p:last-child,.ch-systems .ch-section-heading>p:not(.ch-label),.ch-system-copy>p:not(.ch-label),.ch-system-media .ch-figure figcaption {color:#bcc5ca}
+.ir-team-section :is(h2,h3,a,.team-duty),.ch-systems :is(h2,h3,a,b) {color:var(--ink)}
+.ch-system-copy li {color:#c4cdd1}
+.ch-system-copy>p:not(.ch-label),.ir-team-section p,.ir-team-section li {font-size:1rem}
+.ch-story-index {display:none}
+.section[style*="background:#e9e7e1"] {background:#1c2023!important;color:var(--ink)}
+.section[style*="background:#e9e7e1"] :is(p,li) {color:#c4cdd1}
+.model-stage {color:#20282d;color-scheme:light}
+.model-stage .button {color:#20282d;background:#fff;border-color:#505c63}
+.model-stage .button:hover {background:#d9dfe2;color:#11191e}
+.model-stage .explore-note,.model-stage .model-status {color:#46545e;font-size:.875rem}
+.phase-controls button[aria-pressed=true],.model-stage>button:not(.button) {background:#9b2040;color:#fff;border-color:#b64d68}
+.mission-systems a:hover,.mission-systems a:focus-visible {background:#edf0ed;color:#182026}
+.skip {background:#182026;color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #f2bdc7;outline-offset:5px}
+.home-coverage {grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.home-coverage .coverage-story {grid-column:1/-1;max-width:70ch}
+.home-coverage .social-story {min-width:0}
+.social-embed {max-width:none;overflow:hidden}
+.social-embed iframe {height:540px}
+.instagram-media {width:100%;min-width:0!important;max-width:none!important;margin:0!important;padding:1.25rem;background:#22272b;color:#edf0ed}
+.instagram-media a {color:#f0bcc7;text-decoration:underline}
+.social-fallback {margin:.75rem 0 0;font-size:.875rem;color:#bcc5ca}
+@media(max-width:760px) {.home-coverage {grid-template-columns:1fr}.home-coverage .coverage-story {grid-column:auto}.social-embed iframe {height:520px}}
