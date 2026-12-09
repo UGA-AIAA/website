@@ -1,0 +1,6 @@
+# Ownership is enforced only when repository rules require code-owner review.
+# Add another trusted maintainer before requiring independent approval.
+* @UGA-AIAA
+/.github/ @UGA-AIAA
+/scripts/ @UGA-AIAA
+/build.mjs @UGA-AIAA
