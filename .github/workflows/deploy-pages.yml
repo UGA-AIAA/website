@@ -37,6 +37,7 @@ jobs:
           for file in dist/*.js; do node --check "$file"; done
       - run: node build.mjs
       - run: python3 verify-site.py
+      - run: python3 scripts/verify-security.py
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
         id: pages
       - name: Prepare project URL

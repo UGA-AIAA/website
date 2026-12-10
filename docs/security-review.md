@@ -4,6 +4,14 @@ Reviewed December 9, 2026. Repository: UGA-AIAA/website. Scope: source, GitHub A
 
 ## Recommended publishing process
 
+### Follow-up verification
+
+The follow-up review enabled and read back private vulnerability reporting, the dependency graph, Dependabot alerts, secret scanning and repository push protection in GitHub. No paid AI scanning was enabled. Branch protection is still pending until the workflow change is validated and merged. Independent review remains dependent on naming another trusted maintainer.
+
+A direct HEAD request to the Pages homepage returned HTTP 200 and HSTS. It did not return CSP, X-Content-Type-Options, Referrer-Policy, Permissions-Policy or X-Frame-Options headers. These observations describe the reviewed response, not every URL or future deployment.
+
+This PR adds a meta-delivered CSP restricting scripts to this site and frames to the three reviewed providers. It replaces Instagram's parent-page embed loader with a sandboxed cross-origin iframe and sandboxes LinkedIn and calendar frames. It also adds a referrer policy and generated-page checks rejecting inline/external scripts, inline event handlers, JavaScript URLs and unsafe frames. Negative fixtures verify those checks actually reject the unwanted cases. These changes need browser verification after deployment, especially social embeds, calendar navigation and the lazy-loaded 3D viewer. Meta CSP does not supply the missing response-only controls.
+
 Use a feature branch → pull request → passing validation → authorized merge to protected `main` → automatic Pages deployment. Keep the Google Sites page as a stable embed. Routine content updates should never require editing Google Sites or uploading files to a separate host.
 
 A public repository lets visitors read and fork the code; it does not give them permission to merge or deploy. Publication authority comes from repository write/admin rights, installed apps, workflow permissions, and deployment rules. Treat the Google Sites owner and editors as a separate authority: they can replace the embed even if GitHub is protected.

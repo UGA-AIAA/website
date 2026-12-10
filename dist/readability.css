@@ -46,3 +46,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #f
 .instagram-media a {color:#f0bcc7;text-decoration:underline}
 .social-fallback {margin:.75rem 0 0;font-size:.875rem;color:#bcc5ca}
 @media(max-width:760px) {.home-coverage {grid-template-columns:1fr}.home-coverage .coverage-story {grid-column:auto}.social-embed iframe {height:520px}}
+
+.church-page .ch-steps li>b {color:#c4cdd1}
