@@ -6,7 +6,7 @@ Reviewed December 9, 2026. Repository: UGA-AIAA/website. Scope: source, GitHub A
 
 ### Follow-up verification
 
-The follow-up review enabled and read back private vulnerability reporting, the dependency graph, Dependabot alerts, secret scanning and repository push protection in GitHub. No paid AI scanning was enabled. Branch protection is still pending until the workflow change is validated and merged. Independent review remains dependent on naming another trusted maintainer.
+The follow-up review enabled and read back private vulnerability reporting, the dependency graph, Dependabot alerts, secret scanning and repository push protection in GitHub. No paid AI scanning was enabled. The active `Protect production main` ruleset now requires pull requests, the GitHub Actions `validate` check, an up-to-date branch and resolved conversations; it blocks force pushes and deletion. Its bypass list is empty. Required approvals remain zero so the existing maintainer can use the checked-PR process without a second reviewer. Independent review remains dependent on naming another trusted maintainer.
 
 A direct HEAD request to the Pages homepage returned HTTP 200 and HSTS. It did not return CSP, X-Content-Type-Options, Referrer-Policy, Permissions-Policy or X-Frame-Options headers. These observations describe the reviewed response, not every URL or future deployment.
 
