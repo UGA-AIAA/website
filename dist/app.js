@@ -109,5 +109,5 @@ if(typeof document!=='undefined'){
  enhancePhotoGalleries();
  if(typeof enhanceIrec==='function')enhanceIrec(()=>noMotion);
  if(typeof enhanceChurch==='function')enhanceChurch(()=>noMotion);
- const showCalendar=document.querySelector('#load-calendar');if(showCalendar)showCalendar.addEventListener('click',()=>{const iframe=document.createElement('iframe');iframe.src=calendar;iframe.title='AIAA at UGA live event calendar';iframe.style.cssText='width:100%;height:600px;border:0;margin-top:25px';iframe.loading='lazy';document.querySelector('#calendar-container').append(iframe);showCalendar.remove();});
+ const showCalendar=document.querySelector('#load-calendar');if(showCalendar)showCalendar.addEventListener('click',()=>{const iframe=document.createElement('iframe');iframe.src=calendar;iframe.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');iframe.referrerPolicy='strict-origin-when-cross-origin';iframe.title='AIAA at UGA live event calendar';iframe.style.cssText='width:100%;height:600px;border:0;margin-top:25px';iframe.loading='lazy';document.querySelector('#calendar-container').append(iframe);showCalendar.remove();});
 }

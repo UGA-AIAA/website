@@ -9,13 +9,18 @@ jobs:
       GIT_DEFAULT_HASH: sha256
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          ref: main
-      - uses: actions/setup-node@v4
+          ref: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.number) || github.ref_name }}
+          persist-credentials: false
+      - name: Verify the checked-out event commit
+        env:
+          EXPECTED_COMMIT: ${{ github.sha }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_COMMIT"
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '22'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
       - name: Ensure imported assets are available
@@ -26,7 +31,8 @@ jobs:
           for file in dist/*.js; do node --check "$file"; done
       - run: node build.mjs
       - run: python3 verify-site.py
-      - uses: actions/upload-artifact@v4
+      - run: python3 scripts/verify-security.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: website-dist
           path: dist
