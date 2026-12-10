@@ -10,13 +10,25 @@ The follow-up review enabled and read back private vulnerability reporting, the 
 
 A direct HEAD request to the Pages homepage returned HTTP 200 and HSTS. It did not return CSP, X-Content-Type-Options, Referrer-Policy, Permissions-Policy or X-Frame-Options headers. These observations describe the reviewed response, not every URL or future deployment.
 
-This PR adds a meta-delivered CSP restricting scripts to this site and frames to the three reviewed providers. It replaces Instagram's parent-page embed loader with a sandboxed cross-origin iframe and sandboxes LinkedIn and calendar frames. It also adds a referrer policy and generated-page checks rejecting inline/external scripts, inline event handlers, JavaScript URLs and unsafe frames. Negative fixtures verify those checks actually reject the unwanted cases. These changes need browser verification after deployment, especially social embeds, calendar navigation and the lazy-loaded 3D viewer. Meta CSP does not supply the missing response-only controls.
+This PR adds a meta-delivered CSP restricting scripts to this site and frames to the three reviewed providers. It replaces Instagram's parent-page embed loader with a sandboxed cross-origin iframe and sandboxes LinkedIn and calendar frames. It also adds a referrer policy and generated-page checks rejecting inline/external scripts, inline event handlers, JavaScript URLs and unsafe frames. Negative fixtures verify those checks actually reject the unwanted cases. Browser verification after deployment confirmed that Instagram and LinkedIn content render, the shared calendar loads its schedule, and the program filter works. The browser has no WebGL 2, so the CAD fallback message was verified but full 3D rendering remains unverified in this environment. Meta CSP does not supply the missing response-only controls.
+
+### Verified controls and remaining boundaries
+
+- PR #1 merged through the protected branch after successful validation. The resulting `main` build and Pages deployment succeeded.
+- Actions now permit the owner's actions and GitHub-created actions; unrelated Marketplace creators are not automatically allowed. Full-length action commit pinning is enforced in settings. The default token remains read-only, and Actions cannot create or approve PRs by default.
+- All external contributors require approval before their PR workflows can run. This approval concerns running CI; it does not grant permission to merge or deploy.
+- Repository access lists zero human collaborators and zero deploy keys. The only listed GitHub App is the ChatGPT Codex Connector. This inventory does not audit every account-level token, session or recovery method.
+- The live page was checked for its meta CSP and had no third-party scripts in the parent document. Provider scripts still run inside their sandboxed frames. Google Fonts remains an external stylesheet/font dependency.
+- Automated checks passed for 60 HTML files and 517 local anchor references. Active-content checks passed, including safe and negative fixtures.
+- Account authentication was reviewed separately. Account-specific findings and credential setup tasks are shared privately with the owner; no credential material or recovery details are stored here. Google Sites ownership, sharing and account recovery remain separate follow-ups.
+
+The current policy supports one maintainer: PRs and passing checks are mandatory, but independent approval is not. Naming a second trusted maintainer would allow a required independent review. Owners can still change repository policy, and Google Sites owners can replace the embed. These are administrative trust boundaries, not controls a website can remove.
 
 Use a feature branch → pull request → passing validation → authorized merge to protected `main` → automatic Pages deployment. Keep the Google Sites page as a stable embed. Routine content updates should never require editing Google Sites or uploading files to a separate host.
 
 A public repository lets visitors read and fork the code; it does not give them permission to merge or deploy. Publication authority comes from repository write/admin rights, installed apps, workflow permissions, and deployment rules. Treat the Google Sites owner and editors as a separate authority: they can replace the embed even if GitHub is protected.
 
-## Observed state
+## Initial observations before hardening
 
 | Control | Evidence at review | Assessment |
 | --- | --- | --- |
@@ -40,7 +52,7 @@ A public repository lets visitors read and fork the code; it does not give them 
 5. Pin direct action references to commits resolved from the official `actions/*` repositories. Upgrade checkout, Node setup, and Python setup to their current v6 lines. Add weekly Dependabot PRs for action updates. Review transitive actions too: pinning a direct action does not automatically freeze every action it invokes.
 6. Identify UGA-AIAA as code owner. This records ownership; it is not a permission barrier until repository settings enforce it.
 
-These are proposed changes until this PR is merged. Repository settings, account settings, access grants and Google Sites permissions are unchanged by these files.
+The source controls described here were merged through PR #1. Repository rules and scanning settings were configured separately and are summarized in the follow-up verification. No credentials or Google Sites sharing permissions were changed.
 
 ## Highest-priority administrative controls
 
