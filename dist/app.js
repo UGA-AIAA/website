@@ -28,7 +28,7 @@ const aliases={
  '/home':'/', '/home/get-involved':'/join/', '/home/alumni-spotlight':'/about/alumni/',
  '/projects/beginner':'/teams/beginner-rocketry/', '/projects/advanced-rocketry':'/teams/advanced-rocketry/', '/projects/rc-planes':'/teams/rc-planes/', '/projects/open-projects':'/teams/open-projects/',
  '/teams/irec/irec-projects/generation-4-2027':'/missions/generation-4/', '/teams/irec/irec-projects/magnolia':'/missions/magnolia/', '/teams/irec/irec-projects/cloud':'/missions/cloud/', '/teams/irec/irec-projects/updawg':'/missions/updawg/',
- '/teams/irec/irec-subteams/embedded':'/teams/irec/#team-embedded', '/teams/irec/irec-subteams/propulsion':'/teams/irec/#team-propulsion', '/teams/irec/irec-subteams/sims':'/teams/irec/#team-simulations', '/teams/irec/irec-subteams/structures':'/teams/irec/#team-structures',
+ '/teams/irec/irec-subteams/embedded':'/teams/irec/embedded/', '/teams/irec/irec-subteams/propulsion':'/teams/irec/propulsion/', '/teams/irec/irec-subteams/sims':'/teams/irec/simulations/', '/teams/irec/irec-subteams/structures':'/teams/irec/structures/',
  '/sponsors/sponsors':'/support/sponsors/', '/sponsors/donations':'/support/', '/about/aiaa-membership':'/join/membership/', '/about/community-outreach':'/about/outreach/', '/about/purpose':'/about/', '/about/scholarships':'/join/scholarships/',
  '/home/membership':'/join/membership/', '/home/aiaa-membership':'/join/membership/', '/home/scholarships':'/join/scholarships/', '/projects':'/programs/', '/teams':'/programs/'
 };
@@ -107,6 +107,7 @@ if(typeof document!=='undefined'){
  const slider=document.querySelector('#deployment');if(slider)slider.addEventListener('input',()=>{const angle=Number(slider.value);document.querySelector('#deployment-output').textContent=angle+'°';slider.setAttribute('aria-valuetext',angle+' degrees');document.querySelector('.hinged-flap-left').setAttribute('transform',`rotate(${-angle} 24 118)`);document.querySelector('.hinged-flap-right').setAttribute('transform',`rotate(${angle} 66 118)`);});
  enhanceUga(()=>noMotion);
  enhancePhotoGalleries();
+ if(typeof enhanceHistoryTimeline==='function')enhanceHistoryTimeline();
  if(typeof enhanceIrec==='function')enhanceIrec(()=>noMotion);
  if(typeof enhanceChurch==='function')enhanceChurch(()=>noMotion);
  const showCalendar=document.querySelector('#load-calendar');if(showCalendar)showCalendar.addEventListener('click',()=>{const iframe=document.createElement('iframe');iframe.src=calendar;iframe.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox');iframe.referrerPolicy='strict-origin-when-cross-origin';iframe.title='AIAA at UGA live event calendar';iframe.style.cssText='width:100%;height:600px;border:0;margin-top:25px';iframe.loading='lazy';document.querySelector('#calendar-container').append(iframe);showCalendar.remove();});
