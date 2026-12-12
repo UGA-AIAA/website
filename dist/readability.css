@@ -98,7 +98,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #e
 .sponsor-ribbon img {filter:none!important}
 .homepage-sponsors .text-link {color:#243b43}
 /* Evidence is given a light, document-like surface within dark vehicle chapters. */
-.system-story {--ink:#183039;--muted:#405a63;--line:#b8c7c7;--red:#9a1938;background:#e9eeeb;color:var(--ink);border-color:#becbc9}
+.system-story {--ink:#183039;--muted:#405a63;--line:#b8c7c7;--red:#9a1938;background:#e9eeeb;color:var(--ink);border-color:#becbc9;padding:clamp(24px,3.5vw,52px);margin-top:28px}
 .system-story .eyebrow {color:#4e666d!important}
 .system-story h2 {font-size:clamp(2rem,3.5vw,3.2rem);font-weight:500;line-height:1.13}
 .system-story h3 {font-size:1.5rem;font-weight:500;line-height:1.2}
