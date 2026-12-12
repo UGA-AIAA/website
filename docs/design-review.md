@@ -36,3 +36,5 @@ python3 scripts/prepare-pages.py /website
 ```
 
 The local build produced 34 canonical pages and 26 aliases, checked 517 local anchor references without errors, and passed the security gate with negative fixtures rejected. The cloud browser cannot connect to this workspace's localhost, so rendered verification uses the deployed GitHub Pages output. GitHub's protected PR validation remains required before deployment.
+
+Post-deployment browser verification confirmed the redesigned masthead, working competition filter (two teams), rocket Payload navigation to the IREC section, and loaded Instagram and LinkedIn embeds. A follow-up removes unsupported decorative arrow glyphs, keeps complete team thumbnails visible, and increases metadata text size. The Google Sites wrapper still requests the correct Pages URL; its embedded HTML can lag behind the direct site during the host’s ten-minute cache window.
