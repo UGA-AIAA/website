@@ -26,7 +26,7 @@ globalThis.UgaPhotos={
     },
     "b-finished-rockets": {
       "image": "/assets/photos/beginner/finished-rockets.webp",
-      "caption": "Every rocket has its own personality.",
+      "caption": "Decorated rockets in the laboratory.",
       "alt": "A row of individually decorated rockets stands upright along a laboratory wall.",
       "width": 1600,
       "height": 1066,
@@ -34,7 +34,7 @@ globalThis.UgaPhotos={
     },
     "b-workbench-check": {
       "image": "/assets/photos/beginner/workbench-check.webp",
-      "caption": "Getting the details right before launch.",
+      "caption": "Rocket components at the workbench.",
       "alt": "A builder leans over rocket components on a workbench in the UGA laboratory.",
       "width": 1067,
       "height": 1600,
@@ -42,7 +42,7 @@ globalThis.UgaPhotos={
     },
     "b-workshop-collaboration": {
       "image": "/assets/photos/beginner/workshop-collaboration.webp",
-      "caption": "First rockets take shape at the workbench.",
+      "caption": "Airframes and supplies at a shared workbench.",
       "alt": "Two builders stand beside upright cardboard tubes and materials at a shared workbench.",
       "width": 1600,
       "height": 1067,
@@ -50,7 +50,7 @@ globalThis.UgaPhotos={
     },
     "b-airframe-assembly": {
       "image": "/assets/photos/beginner/airframe-assembly.webp",
-      "caption": "Airframe assembly, one careful step at a time.",
+      "caption": "Airframe assembly in the laboratory.",
       "alt": "Builders work with an unpainted rocket airframe and nose cone on the laboratory bench.",
       "width": 1600,
       "height": 1067,
@@ -58,7 +58,7 @@ globalThis.UgaPhotos={
     },
     "b-guided-workbench": {
       "image": "/assets/photos/beginner/guided-workbench.webp",
-      "caption": "Big questions. Hands-on answers.",
+      "caption": "Discussing rocket components at the workbench.",
       "alt": "Two builders discuss work at a table covered with rocket body tubes and supplies.",
       "width": 1600,
       "height": 1067,
@@ -98,7 +98,7 @@ globalThis.UgaPhotos={
     },
     "b-hands-on-build": {
       "image": "/assets/photos/beginner/hands-on-build.webp",
-      "caption": "A first rocket, built by hand.",
+      "caption": "Working on a cardboard airframe tube.",
       "alt": "A builder works with a small cardboard tube while seated beside the workbench.",
       "width": 1067,
       "height": 1600,
@@ -123,7 +123,7 @@ globalThis.UgaPhotos={
     },
     "b-workshop-conversation": {
       "image": "/assets/photos/beginner/workshop-conversation.webp",
-      "caption": "The people behind each build.",
+      "caption": "Builders discussing rocket components in the laboratory.",
       "alt": "Two builders talk in the laboratory with rocket components visible behind them.",
       "width": 1067,
       "height": 1600,
@@ -131,7 +131,7 @@ globalThis.UgaPhotos={
     },
     "b-airframe-teamwork": {
       "image": "/assets/photos/beginner/airframe-teamwork.webp",
-      "caption": "Building with the team.",
+      "caption": "Builders with an airframe beside the workbench.",
       "alt": "Two builders stand near the laboratory workbench; one holds a white airframe.",
       "width": 1067,
       "height": 1600,
@@ -139,7 +139,7 @@ globalThis.UgaPhotos={
     },
     "b-assembly-bench": {
       "image": "/assets/photos/beginner/assembly-bench.webp",
-      "caption": "Working through the details.",
+      "caption": "Preparing tubes and supplies at the assembly bench.",
       "alt": "A builder works over cardboard tubes and supplies on the laboratory bench.",
       "width": 1067,
       "height": 1600,
@@ -147,7 +147,7 @@ globalThis.UgaPhotos={
     },
     "b-lab-build-overview": {
       "image": "/assets/photos/beginner/lab-build-overview.webp",
-      "caption": "The next flight starts on this bench.",
+      "caption": "Airframes and assembly work in the rocketry laboratory.",
       "alt": "A wide laboratory view showing builders, unfinished tubes, and a white rocket on the bench.",
       "width": 1600,
       "height": 1067,
@@ -155,7 +155,7 @@ globalThis.UgaPhotos={
     },
     "b-launch-field-group": {
       "image": "/assets/photos/beginner/launch-field-group.webp",
-      "caption": "Together at the launch field.",
+      "caption": "The group with its rockets at the launch field.",
       "alt": "A group gathers outdoors beside a row of colorful rockets laid on the grass.",
       "width": 1600,
       "height": 900,
@@ -163,7 +163,7 @@ globalThis.UgaPhotos={
     },
     "b-launch-field-ready": {
       "image": "/assets/photos/beginner/launch-field-ready.webp",
-      "caption": "Bringing a rocket to the field.",
+      "caption": "A blue rocket and its builders at the launch field.",
       "alt": "Two people stand with a blue rocket at the outdoor launch field; launch rails are visible behind them.",
       "width": 1286,
       "height": 857,
@@ -171,7 +171,7 @@ globalThis.UgaPhotos={
     },
     "b-rocket-field-portrait": {
       "image": "/assets/photos/beginner/rocket-field-portrait.webp",
-      "caption": "A finished rocket, ready for the field.",
+      "caption": "Builders with a completed rocket at the launch field.",
       "alt": "Two people stand at the launch field holding a brightly colored rocket.",
       "width": 1286,
       "height": 857,
@@ -187,7 +187,7 @@ globalThis.UgaPhotos={
     },
     "b-rocket-outdoors": {
       "image": "/assets/photos/beginner/rocket-outdoors.webp",
-      "caption": "From the workshop to open skies.",
+      "caption": "A yellow and black rocket at the launch field.",
       "alt": "A low-angle outdoor view of a person holding a yellow and black rocket against a blue sky.",
       "width": 1084,
       "height": 1600,
@@ -196,7 +196,7 @@ globalThis.UgaPhotos={
     },
     "b-launch-rail-check": {
       "image": "/assets/photos/beginner/launch-rail-check.webp",
-      "caption": "Working through a field check.",
+      "caption": "A green and white rocket on the launch rail.",
       "alt": "Two people stand beside a green and white rocket on a launch rail.",
       "width": 1067,
       "height": 1600,
@@ -204,7 +204,7 @@ globalThis.UgaPhotos={
     },
     "b-launch-setup": {
       "image": "/assets/photos/beginner/launch-setup.webp",
-      "caption": "Hands-on launch preparation.",
+      "caption": "Positioning a blue rocket at the launch rail.",
       "alt": "Two people handle a blue rocket positioned at an outdoor launch rail.",
       "width": 1067,
       "height": 1600,
@@ -228,7 +228,7 @@ globalThis.UgaPhotos={
     },
     "a-completed-rocket-angle": {
       "image": "/assets/photos/advanced/completed-rocket-angle.webp",
-      "caption": "A closer look at the finished vehicle.",
+      "caption": "The completed black rocket in the laboratory.",
       "alt": "Another laboratory view of the tall black rocket and surrounding workbenches.",
       "width": 1170,
       "height": 1560,
@@ -245,7 +245,7 @@ globalThis.UgaPhotos={
     },
     "a-fin-joint-detail": {
       "image": "/assets/photos/advanced/fin-joint-detail.webp",
-      "caption": "The details at the fin joints.",
+      "caption": "Masking and adhesive at a fin joint.",
       "alt": "Close-up of a black rocket fin joint with masking materials and adhesive visible.",
       "width": 1170,
       "height": 878,
@@ -534,7 +534,7 @@ globalThis.UgaPhotos={
     },
     "updawg-payload": {
       "image": "/assets/missions/updawg-viper.jpg",
-      "caption": "VIPER / UpDawg’s actual student research payload.",
+      "caption": "VIPER, UpDawg’s student research payload.",
       "alt": "VIPER / UpDawg’s actual student research payload.",
       "width": 964,
       "height": 718,
