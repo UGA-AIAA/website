@@ -80,11 +80,10 @@ if(typeof document!=='undefined'){
  document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
  const path=location.pathname.replace(/\/?$/,'/');
  const currentNav=[...nav.querySelectorAll('a')].filter(link=>path.startsWith(link.pathname)||link.pathname==='/programs/'&&path.startsWith('/teams/')).sort((a,b)=>b.pathname.length-a.pathname.length)[0];if(currentNav)currentNav.setAttribute('aria-current',currentNav.pathname===path&&!currentNav.hash?'page':'location');
- const reduced=matchMedia('(prefers-reduced-motion: reduce)'), motion=document.querySelector('#motion-toggle');
- let preference=null;try{preference=localStorage.getItem('uga-motion');}catch{}
- let noMotion=reduced.matches||preference==='off';
- function setMotion(off){noMotion=off||reduced.matches;document.documentElement.classList.toggle('no-motion',noMotion);motion.textContent='Motion: '+(noMotion?'off':'on')+(reduced.matches?' (system)':'');motion.setAttribute('aria-pressed',String(noMotion));motion.disabled=reduced.matches;}
- setMotion(noMotion);motion.addEventListener('click',()=>{setMotion(!noMotion);preference=noMotion?'off':'on';try{localStorage.setItem('uga-motion',preference);}catch{}});reduced.addEventListener('change',e=>setMotion(e.matches||preference==='off'));
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ let noMotion=reduced.matches;
+ function setMotion(off){noMotion=off;document.documentElement.classList.toggle('no-motion',off);}
+ setMotion(reduced.matches);reduced.addEventListener('change',e=>setMotion(e.matches));
  const hero=document.querySelector('.hero');let framePending=false;
  const flow=document.querySelector('.flow-section'), noise=document.querySelector('#heat feTurbulence');
  if(flow&&noise&&'IntersectionObserver' in window){
