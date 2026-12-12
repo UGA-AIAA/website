@@ -61,7 +61,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #e
 .program-card:hover {background:transparent;color:var(--ink);transform:none!important}
 .program-card:focus-visible {outline-color:#9a1736}
 .program-card .program-cover {height:126px;min-height:0;margin:0;background:#d2d9d5;overflow:hidden}
-.program-card .program-cover img {display:block;width:100%;height:100%;object-fit:cover;filter:none;transform:none;transition:opacity .2s ease}
+.program-card .program-cover img {display:block;width:100%;height:100%;object-fit:contain;filter:none;transform:none;transition:opacity .2s ease}
 .program-card:hover .program-cover img {opacity:.92}
 .program-type {font-size:.75rem!important;color:var(--muted)!important;margin:0 0 7px!important}
 .program-card h3 {font-size:1.55rem;font-weight:500;letter-spacing:-.025em;line-height:1.16;max-width:none;margin:0 0 12px}
@@ -98,7 +98,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #e
 .sponsor-ribbon img {filter:none!important}
 .homepage-sponsors .text-link {color:#243b43}
 /* Evidence is given a light, document-like surface within dark vehicle chapters. */
-.system-story {--ink:#183039;--muted:#405a63;--line:#b8c7c7;--red:#9a1938;background:#e9eeeb;color:var(--ink);border-color:#becbc9}
+.system-story {--ink:#183039;--muted:#405a63;--line:#b8c7c7;--red:#9a1938;background:#e9eeeb;color:var(--ink);border-color:#becbc9;padding:clamp(24px,3.5vw,52px);margin-top:28px}
 .system-story .eyebrow {color:#4e666d!important}
 .system-story h2 {font-size:clamp(2rem,3.5vw,3.2rem);font-weight:500;line-height:1.13}
 .system-story h3 {font-size:1.5rem;font-weight:500;line-height:1.2}
@@ -210,3 +210,7 @@ footer {background:#0b1214}
  .photo-grid.featured .photo-card img {height:280px!important}.footer-bottom {gap:18px}
  .ir-hero h1,.ch-hero h1 {font-size:2.8rem!important}
 }
+
+/* Small metadata remains readable without competing with the primary content. */
+.filter-result,.source-link,.ir-chapter-nav a,.ir-result>p,.ir-result strong span,.ir-hero-bottom,.ch-figure figcaption {font-size:.8125rem}
+.program-card:nth-child(n) {border-left:0;border-right:0}
