@@ -17,7 +17,7 @@ These references informed hierarchy and composition. Their copy, logos, photogra
 - Set a larger photographic masthead; preserve the full Magnolia team image, including all faces, at every width.
 - Remove hidden decorative coordinates, scroll prompts and the generic ignition illustration from the homepage.
 - Alternate dark news/vehicle chapters with pale sponsor, team directory and engineering-study surfaces.
-- Replace vague catchphrases in mission summaries, headings and 19 photograph captions with concrete descriptions.
+- Replace vague catchphrases in mission summaries, headings and 19 photograph captions, as well as gallery headings with concrete descriptions.
 - Display existing research-paper links within mission system articles.
 - Preserve embedded social posts, the automatic slideshow, sponsor marquee, interactive schematic, keyboard access and reduced-motion controls.
 - Label the rocket anatomy as a concept schematic rather than a measured engineering drawing; point the airbrakes upward.

@@ -105,7 +105,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #e
 .system-story .technical-figure {background:transparent}
 .system-story .technical-figure figcaption {background:transparent;color:#405a63}
 .system-story :is(.facts li,.system-copy p,.research-card p) {color:#405a63;font-size:1rem}
-.system-story .text-link {color:#941f3c}
+.system-story .text-link,.system-story .article a:not(.button) {color:#941f3c}
+.system-story .note {background:#dce4e0;color:#344e57;border-left-color:#9a1938}
+.system-story .article .note {color:#344e57}
 .system-story .system-research {border-color:#a5b8b9}
 .research-card {padding:20px 0;border-color:var(--line)}
 .research-card h4 {font-size:1rem;font-weight:600}

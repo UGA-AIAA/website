@@ -601,7 +601,7 @@ globalThis.UgaPhotos={
         "research-conference-presentation",
         "cloud-launch-field"
       ],
-      "title": "Find your people. Build your next idea.",
+      "title": "Team activities",
       "intro": "Learning, aircraft, rocketry, and research within the AIAA community."
     },
     "/teams/beginner-rocketry/": {
@@ -626,7 +626,7 @@ globalThis.UgaPhotos={
         "a-fin-masking",
         "a-fin-joint-detail"
       ],
-      "title": "The next level, in the details.",
+      "title": "Advanced Rocketry workshop",
       "intro": ""
     },
     "/teams/rc-planes/": {
@@ -637,7 +637,7 @@ globalThis.UgaPhotos={
         "rc-planes-5",
         "dbf-team-driftmier"
       ],
-      "title": "An aircraft community in Athens.",
+      "title": "RC aircraft and flight practice",
       "intro": "RC Planes workshop photos, alongside UGA’s Design, Build, Fly team."
     },
     "/teams/design-build-fly/": {
@@ -649,7 +649,7 @@ globalThis.UgaPhotos={
         "hermeus-industry-tour",
         "rc-planes-3"
       ],
-      "title": "Ideas take shape through teamwork.",
+      "title": "Aircraft design and assembly",
       "intro": "UGA’s DBF aircraft and team, plus scenes from the wider AIAA aircraft community."
     },
     "/teams/irec/": {
@@ -664,7 +664,7 @@ globalThis.UgaPhotos={
         "cloud-team",
         "updawg-team"
       ],
-      "title": "Irec project images",
+      "title": "IREC project photographs",
       "intro": "Engineering figures and hardware from the team’s project records."
     },
     "/teams/capstone/": {
@@ -676,7 +676,7 @@ globalThis.UgaPhotos={
         "magnolia-preparation",
         "aiaa-lab-interior"
       ],
-      "title": "Research you can hold.",
+      "title": "Capstone experiments",
       "intro": "Actual payload and avionics hardware, and students sharing their engineering work."
     },
     "/teams/open-projects/": {
@@ -688,7 +688,7 @@ globalThis.UgaPhotos={
         "rc-planes-3",
         "engagement-fair-3"
       ],
-      "title": "A place to explore an idea.",
+      "title": "Student project work",
       "intro": "Scenes from the AIAA lab, workshops, and student community."
     },
     "/missions/": {
@@ -700,7 +700,7 @@ globalThis.UgaPhotos={
         "cloud-launch",
         "b-airframe-assembly"
       ],
-      "title": "The people behind the vehicles.",
+      "title": "Competition vehicles and teams",
       "intro": "Four generations of engineering, built by the UGA rocketry community."
     },
     "/missions/magnolia/": {
@@ -713,7 +713,7 @@ globalThis.UgaPhotos={
         "magnolia-closeup",
         "magnolia-crew"
       ],
-      "title": "Magnolia, beyond the drawings.",
+      "title": "Magnolia hardware and flight preparation",
       "intro": "The actual vehicle, the crew, and the hardware behind the mission."
     },
     "/missions/cloud/": {
@@ -723,7 +723,7 @@ globalThis.UgaPhotos={
         "cloud-manufacturing",
         "cloud-electronics"
       ],
-      "title": "Cloud, from workbench to flight line.",
+      "title": "Cloud assembly and testing",
       "intro": "Real team, hardware, and test-launch photography."
     },
     "/missions/updawg/": {
@@ -732,7 +732,7 @@ globalThis.UgaPhotos={
         "updawg-fins",
         "updawg-payload"
       ],
-      "title": "The first chapter, in pictures.",
+      "title": "UpDawg and the VIPER payload",
       "intro": "UpDawg’s team, fiberglass construction, and VIPER research hardware."
     },
     "/missions/generation-4/": {
@@ -743,7 +743,7 @@ globalThis.UgaPhotos={
         "cloud-electronics",
         "general-meeting-1"
       ],
-      "title": "The community building the next chapter.",
+      "title": "UGA rocketry workshop",
       "intro": "Scenes from UGA rocketry and the AIAA lab; Church remains in development."
     },
     "/events/": {
@@ -758,7 +758,7 @@ globalThis.UgaPhotos={
         "meeting-workshop-2",
         "meeting-workshop-3"
       ],
-      "title": "See you there.",
+      "title": "Meetings and visits",
       "intro": "Meetings, projects, industry visits, and the moments in between."
     },
     "/join/": {
@@ -770,7 +770,7 @@ globalThis.UgaPhotos={
         "b-launch-field-group",
         "rc-planes-3"
       ],
-      "title": "There is room for your curiosity.",
+      "title": "Working with the team",
       "intro": "Find a community through hands-on projects and time together."
     },
     "/about/": {
@@ -782,7 +782,7 @@ globalThis.UgaPhotos={
         "magnolia-team",
         "dbf-team-driftmier"
       ],
-      "title": "Aerospace is a community.",
+      "title": "AIAA student activities",
       "intro": "AIAA at UGA, in the workshop and beyond."
     },
     "/about/leadership/": {
@@ -792,7 +792,7 @@ globalThis.UgaPhotos={
         "community-social-3",
         "magnolia-crew"
       ],
-      "title": "A community worth building.",
+      "title": "Team meetings and events",
       "intro": "Scenes from the broader AIAA student community."
     },
     "/about/history/": {
@@ -803,7 +803,7 @@ globalThis.UgaPhotos={
         "b-launch-field-group",
         "dbf-team-driftmier"
       ],
-      "title": "The story continues.",
+      "title": "Previous vehicles and projects",
       "intro": "The teams, workshops, and aircraft behind our shared history."
     },
     "/about/alumni/": {
@@ -813,7 +813,7 @@ globalThis.UgaPhotos={
         "general-meeting-1",
         "community-social-1"
       ],
-      "title": "Connections that continue.",
+      "title": "Industry visits and presentations",
       "intro": "Industry visits, research presentations, and the AIAA community."
     },
     "/about/outreach/": {
@@ -823,7 +823,7 @@ globalThis.UgaPhotos={
         "general-meeting-1",
         "b-finished-rockets"
       ],
-      "title": "Share the spark.",
+      "title": "Student engagement activities",
       "intro": "AIAA engagement-fair and student-community photos."
     },
     "/join/membership/": {
@@ -834,7 +834,7 @@ globalThis.UgaPhotos={
         "research-conference-presentation",
         "community-social-1"
       ],
-      "title": "A wider aerospace community.",
+      "title": "AIAA meetings and industry connections",
       "intro": "Meetings, industry connections, and opportunities to share student work."
     },
     "/join/scholarships/": {
@@ -844,7 +844,7 @@ globalThis.UgaPhotos={
         "hermeus-industry-tour",
         "b-workshop-collaboration"
       ],
-      "title": "Build your next chapter.",
+      "title": "Student research and presentations",
       "intro": "Student research, shared learning, and connections beyond the workshop."
     },
     "/support/": {
@@ -855,7 +855,7 @@ globalThis.UgaPhotos={
         "b-finished-rockets",
         "magnolia-crew"
       ],
-      "title": "Support the work behind the flight.",
+      "title": "Student builds and competition hardware",
       "intro": "Real student builds, aircraft, and competition hardware."
     },
     "/support/sponsors/": {
@@ -865,7 +865,7 @@ globalThis.UgaPhotos={
         "b-fin-alignment",
         "hermeus-industry-tour"
       ],
-      "title": "Make the next build possible.",
+      "title": "Projects supported by our sponsors",
       "intro": "Our students turn support into hands-on engineering experience."
     },
     "/design-notes/": {
@@ -874,7 +874,7 @@ globalThis.UgaPhotos={
         "b-workshop-collaboration",
         "magnolia-team"
       ],
-      "title": "Designed around real people.",
+      "title": "Team photographs",
       "intro": "Authentic UGA projects and community are at the center of this redesign."
     },
     "/teams/irec/structures/": {
