@@ -93,7 +93,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #e
 .homepage-sponsors .section-head {margin-bottom:20px}
 .homepage-sponsors h2 {font-size:1.5rem;font-weight:500}
 .homepage-sponsors .eyebrow {color:#435a61!important}
-.sponsor-ribbon {border-color:#71868c;background:#182326}
+.sponsor-ribbon {border-color:#b9c4c3;background:#fff;mask-image:none}
 .sponsor-ribbon-item {background:transparent!important;border:0!important}
 .sponsor-ribbon img {filter:none!important}
 .homepage-sponsors .text-link {color:#243b43}
@@ -214,3 +214,13 @@ footer {background:#0b1214}
 /* Small metadata remains readable without competing with the primary content. */
 .filter-result,.source-link,.ir-chapter-nav a,.ir-result>p,.ir-result strong span,.ir-hero-bottom,.ch-figure figcaption {font-size:.8125rem}
 .program-card:nth-child(n) {border-left:0;border-right:0}
+
+/* Annotation review: native sponsor artwork, article attribution and full Instagram post. */
+.sponsor-ribbon-row img {background:#fff;filter:none;mix-blend-mode:normal}
+.home-coverage .coverage-story h3 {font-size:clamp(1.75rem,3.2vw,2.75rem);grid-row:2/4;max-width:28ch}
+.home-coverage .coverage-date {align-self:end;font-size:1rem;margin-bottom:14px}
+.instagram-post-details {color:#c3cfd0;font-size:.9375rem;margin:-8px 0 22px}
+.home-coverage .social-story {display:flex;flex-direction:column}
+.home-coverage .social-story .social-embed {margin-top:auto}
+.home-coverage .social-embed iframe {height:1000px}
+@media(max-width:600px) {.home-coverage .social-embed iframe {height:940px}.home-coverage .coverage-story h3 {margin-bottom:22px}}
