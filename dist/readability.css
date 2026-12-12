@@ -1,50 +1,212 @@
-/* Shared typography and contrast for the dark presentation theme. */
+/* Shared presentation system: quiet typography, photographic chapters and paper data panels. */
 :root, .irec-page, .church-page {
-  --body: 'IBM Plex Sans', sans-serif;
-  --display: 'IBM Plex Sans Condensed', sans-serif;
-  --mono: 'IBM Plex Sans', sans-serif;
-  --ink: #edf0ed;
-  --muted: #b7bfc3;
+  --body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mono: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --paper: #101719;
+  --ink: #f1f2ed;
+  --muted: #bac3c4;
+  --line: #3b474a;
+  --red: #edacb5;
 }
 body, button, input, select, textarea {font-family:var(--body)}
-body {font-size:1rem;line-height:1.75}
-h1,h2,h3,h4,.hero h1,.page-hero h1,.ir-hero h1,.ch-hero h1 {font-family:var(--display);letter-spacing:-.02em}
-.site-header nav,.nav-submenu a,.footer-grid a {font-size:.9375rem!important}
-.study-bar,.eyebrow,.ir-label,.ch-label,.card-tag,.breadcrumbs,.footer-bottom {font-size:.8125rem!important}
-.eyebrow,.ir-label,.ch-label {letter-spacing:.075em}
-.button,.text-link,.sibling-tabs,.filmstrip-controls button {font-size:.9375rem}
-.program-card p,.quick-card p,.article p,.article li,.aside p,.design-list p,.research-card p {font-size:1rem}
-.technical-figure figcaption,.photo-card figcaption,.photo-lead figcaption,.mission-gallery figcaption,.explore-note,.flight-directory small,.flight-index,.flight-slide figcaption,.home-team-photo figcaption {font-size:.875rem;line-height:1.65}
-.section-head p,.hero-intro,.page-hero p.intro {font-size:1rem}
-.ir-team-section,.ch-systems {color:var(--ink);--ch-accent:#efabb8;--ch-line:#596166}
-.ir-team-section .ir-label,.ch-systems .ch-label,.ch-system-links a span {color:#efabb8}
-.ir-team-section .ir-heading>p:last-child,.ch-systems .ch-section-heading>p:not(.ch-label),.ch-system-copy>p:not(.ch-label),.ch-system-media .ch-figure figcaption {color:#bcc5ca}
-.ir-team-section :is(h2,h3,a,.team-duty),.ch-systems :is(h2,h3,a,b) {color:var(--ink)}
-.ch-system-copy li {color:#c4cdd1}
-.ch-system-copy>p:not(.ch-label),.ir-team-section p,.ir-team-section li {font-size:1rem}
-.ch-story-index {display:none}
-.leader-card {background:#1c2023;border-color:#465056;color:var(--ink)}
-.leader-card p {color:var(--muted)}
-.leader-initials {background:#30383d;color:#f0bcc7}
-.ch-systems b {color:#c4cdd1}
-.section[style*="background:#e9e7e1"] {background:#1c2023!important;color:var(--ink)}
-.section[style*="background:#e9e7e1"] :is(p,li) {color:#c4cdd1}
+body {font-size:1rem;line-height:1.7;background:var(--paper);color:var(--ink)}
+h1,h2,h3,h4,.hero h1,.page-hero h1,.ir-hero h1,.ch-hero h1 {font-family:var(--display);letter-spacing:-.035em;font-weight:500}
+p {text-wrap:pretty}
+h1,h2,h3 {text-wrap:balance}
+a {text-underline-offset:.22em}
+button,summary,a {touch-action:manipulation}
+a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #ecabb5;outline-offset:5px}
+.skip {background:#fff;color:#182026}
+.study-bar {background:#eaece7;color:#344448;letter-spacing:0;font-size:.75rem;padding-block:7px}
+.study-bar a {font-size:.75rem;color:#24383d;text-decoration:underline}
+.site-header {background:#101719f5;height:88px;border-bottom:1px solid #435155;backdrop-filter:blur(8px)}
+.site-header .official-logo {width:180px!important;height:54px!important}
+.site-header nav {gap:24px;font-size:.9375rem!important}
+.site-header nav a,.nav-group summary {font-weight:400}
+.nav-submenu {background:#182326;border-color:#536367;padding:16px 22px;width:260px;box-shadow:0 18px 35px #0003}
+.nav-submenu a {font-size:.9375rem!important;color:#e4e9e7;padding:9px 0}
+.nav-submenu a:hover {text-decoration:underline}
+.site-header nav .nav-join,.mobile-join {border-color:#b9c6c7;color:#f1f2ed}
+.section {padding-block:clamp(60px,7vw,110px)}
+.section-head {gap:30px;align-items:start;margin-bottom:38px}
+.section-head h2,.lab-copy h2 {font-size:clamp(2rem,3.8vw,3.5rem);font-weight:500;line-height:1.08;letter-spacing:-.035em}
+.section-head p,.hero-intro,.page-hero p.intro {font-size:1.0625rem;line-height:1.7}
+.eyebrow,.ir-label,.ch-label {font-size:.75rem!important;font-weight:500;letter-spacing:.09em;color:var(--muted)!important}
+.button,.button.dark,.button.light,.button.outline,.button.ghost {font-size:.9375rem;min-height:46px;padding:12px 20px;font-weight:500;border-radius:0;box-shadow:none;transition:background .2s,color .2s,border-color .2s}
+.button:hover {transform:none;background:#f1f2ed;color:#101719;border-color:#f1f2ed}
+.button span {font-size:1rem}
+.text-link {font-size:.9375rem;font-weight:500}
+/* A photographic opening; the complete team stays visible at every viewport. */
+.hero.aerospace-masthead {display:grid;grid-template-columns:1.25fr 1fr;gap:36px 8%;min-height:0;padding:64px 6.5% 0;background:#101719;align-items:end;overflow:visible}
+.aerospace-masthead .hero-copy {padding:0;max-width:none;grid-column:auto}
+.aerospace-masthead h1 {font-size:clamp(3.4rem,6.4vw,6rem)!important;font-weight:500!important;line-height:1!important;letter-spacing:-.055em!important;margin:0}
+.aerospace-masthead .eyebrow {margin-bottom:22px}
+.hero-brief {padding-bottom:5px}
+.aerospace-masthead .hero-intro {font-size:1.0625rem;max-width:40ch;color:#d0d7d6;margin:0 0 24px}
+.aerospace-masthead .hero-actions {max-width:none;gap:12px;flex-wrap:wrap}
+.aerospace-masthead .hero-actions .button {color:#172629;background:#e9ece7;border-color:#e9ece7}
+.aerospace-masthead .hero-actions .outline {background:transparent;color:#f1f2ed;border-color:#8c9da1}
+.aerospace-masthead .hero-actions .button:hover {background:#b9c7c8;color:#142326;border-color:#b9c7c8}
+.hero.aerospace-masthead .home-team-photo {grid-column:1/-1;width:100%;max-width:none;margin:8px 0 0;transform:none;position:static}
+.aerospace-masthead .home-team-photo img {display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#0b0e0f;filter:none;border:0}
+.aerospace-masthead .home-team-photo figcaption {display:flex;justify-content:space-between;gap:16px;background:transparent;padding:17px 0;color:#bdc8ca;font-size:.8125rem}
+.aerospace-masthead .home-team-photo figcaption a {text-decoration:underline;color:#f0f2ee}
+/* Team directories are an editorial index, rather than repeated product tiles. */
+.team-directory {--ink:#172b31;--muted:#42585f;--line:#b7c2c1;--red:#a51134;background:#e9ece7;color:var(--ink)}
+.team-directory .eyebrow {color:#43595e!important}
+.team-directory .section-head>p {color:var(--muted)}
+.program-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.program-card {display:grid;grid-template-columns:150px minmax(0,1fr);align-items:start;gap:24px;min-height:0;padding:28px 0;background:transparent;color:var(--ink);border:0;border-top:1px solid var(--line);box-shadow:none;transform:none!important}
+.program-card:hover {background:transparent;color:var(--ink);transform:none!important}
+.program-card:focus-visible {outline-color:#9a1736}
+.program-card .program-cover {height:126px;min-height:0;margin:0;background:#d2d9d5;overflow:hidden}
+.program-card .program-cover img {display:block;width:100%;height:100%;object-fit:cover;filter:none;transform:none;transition:opacity .2s ease}
+.program-card:hover .program-cover img {opacity:.92}
+.program-type {font-size:.75rem!important;color:var(--muted)!important;margin:0 0 7px!important}
+.program-card h3 {font-size:1.55rem;font-weight:500;letter-spacing:-.025em;line-height:1.16;max-width:none;margin:0 0 12px}
+.program-card p {font-size:.9375rem;line-height:1.65;max-width:44ch;color:var(--muted);margin:0 0 14px}
+.program-link {font-size:.875rem;font-weight:500;text-decoration:underline;text-decoration-color:#9caeaf;text-underline-offset:5px}
+.program-card:hover .program-link {text-decoration-color:currentColor}
+.directory-more {margin-top:32px}
+.program-filter button,.filter-bar button {font:inherit;font-size:.875rem;color:var(--ink);border-color:var(--line);padding:9px 16px;min-height:44px;background:transparent}
+.program-filter button[aria-pressed=true],.filter-bar button[aria-pressed=true] {background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.team-directory .program-filter button[aria-pressed=true] {background:#203a42;color:#fff;border-color:#203a42}
+.team-directory .button {color:#203a42;border-color:#5c7378}
+.team-directory .button:hover {background:#203a42;color:#fff}
+/* Coverage and feeds occupy distinct columns within one news section. */
+.updates-section {background:#182326;border-color:#435155}
+.home-coverage {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}
+.home-coverage .coverage-story {grid-column:1/-1;max-width:none;border-top:1px solid #687b80;padding:28px 0;display:grid;grid-template-columns:1fr 1.1fr;column-gap:8%}
+.coverage-story>.eyebrow {grid-column:1/-1}
+.home-coverage .coverage-story h3 {font-size:clamp(2rem,4vw,3.5rem);line-height:1.12;margin:8px 0;grid-row:2/4;font-weight:500}
+.home-coverage .coverage-story p:not(.eyebrow) {font-size:1.0625rem;max-width:48ch;color:#c3cfd0;margin:8px 0 18px}
+.coverage-story .text-link {justify-self:start}
+.social-story {min-width:0;border-top:1px solid #43585d;padding-top:24px}
+.social-story h3 {font-size:1.5rem;font-weight:500;margin:8px 0 20px}
+.social-embed {width:100%;max-width:none;overflow:hidden;background:#f6f7f4;border:1px solid #4b5d61}
+.social-embed iframe {width:100%;height:540px;display:block;border:0}
+.social-story>.text-link {margin-top:20px}
+.social-fallback {margin:.75rem 0 0;font-size:.875rem;color:#bcc5ca}
+/* Sponsor assets keep their native colors on a neutral surface. */
+.homepage-sponsors {background:#e9ece7;--ink:#243b43;--muted:#435a61;--line:#b9c4c3;color:var(--ink);padding-block:30px 36px;border-bottom:1px solid var(--line)}
+.homepage-sponsors .section-head {margin-bottom:20px}
+.homepage-sponsors h2 {font-size:1.5rem;font-weight:500}
+.homepage-sponsors .eyebrow {color:#435a61!important}
+.sponsor-ribbon {border-color:#71868c;background:#182326}
+.sponsor-ribbon-item {background:transparent!important;border:0!important}
+.sponsor-ribbon img {filter:none!important}
+.homepage-sponsors .text-link {color:#243b43}
+/* Evidence is given a light, document-like surface within dark vehicle chapters. */
+.system-story {--ink:#183039;--muted:#405a63;--line:#b8c7c7;--red:#9a1938;background:#e9eeeb;color:var(--ink);border-color:#becbc9}
+.system-story .eyebrow {color:#4e666d!important}
+.system-story h2 {font-size:clamp(2rem,3.5vw,3.2rem);font-weight:500;line-height:1.13}
+.system-story h3 {font-size:1.5rem;font-weight:500;line-height:1.2}
+.system-story .technical-figure {background:transparent}
+.system-story .technical-figure figcaption {background:transparent;color:#405a63}
+.system-story :is(.facts li,.system-copy p,.research-card p) {color:#405a63;font-size:1rem}
+.system-story .text-link,.system-story .article a:not(.button) {color:#941f3c}
+.system-story .note {background:#dce4e0;color:#344e57;border-left-color:#9a1938}
+.system-story .article .note {color:#344e57}
+.system-story .system-research {border-color:#a5b8b9}
+.research-card {padding:20px 0;border-color:var(--line)}
+.research-card h4 {font-size:1rem;font-weight:600}
+.research-card p,.article p,.article li,.aside p,.design-list p,.quick-card p {font-size:1rem;line-height:1.75}
+.article p,.article li,.aside p,.design-list p {color:var(--muted)}
+.article a:not(.button),.data-table td a {color:#f0b5c0}
+.article h2,.aside h2 {font-size:2rem;font-weight:500}
+.article h3 {font-size:1.5rem;font-weight:500}
+.quick-card {border:0;border-top:1px solid #607277;background:transparent;padding:26px 0}
+.quick-card:hover {background:transparent}
+.quick-card h3 {font-size:1.6rem;font-weight:500}
+.quick-card>span {font-size:.8125rem;color:#efb6c1;letter-spacing:0}
+.page-hero {padding-block:56px 52px;background:#101719}
+.page-hero h1 {font-size:clamp(2.7rem,5.5vw,5rem);font-weight:500;line-height:1.08;letter-spacing:-.04em;max-width:1100px}
+.page-hero p.intro {max-width:68ch}
+.breadcrumbs {font-size:.8125rem;letter-spacing:0}
+.sibling-tabs {font-size:.9375rem;gap:24px;padding-block:18px}
+.sibling-tabs [aria-current=page] {color:#f0b5c0}
+.mission-lead h2 {font-size:clamp(2rem,4.5vw,4rem);font-weight:500;line-height:1.1}
+.mission-specs strong {font-size:2rem;font-weight:500}
+.mission-specs span,.mission-specs dt,.mission-specs small {font-size:.8125rem;color:#bac8cb;letter-spacing:.035em}
+.mission-specs dd {font-size:1.6rem;font-weight:500}
+.mission-card {border:0;border-top:1px solid #53686d;background:transparent}
+.mission-card-info {padding:24px 0}
+.mission-card-info h2 {font-size:2rem;font-weight:500}
+.mission-card-info p {font-size:1rem}
+.mission-card-art {height:340px!important}
+.mission-card-art img {object-fit:contain!important;filter:none!important}
+.mission-systems a {font-size:.875rem;min-height:44px}
+.mission-systems a:hover,.mission-systems a:focus-visible {background:#edf0ed;color:#182026}
+.technical-figure figcaption,.photo-card figcaption,.photo-lead figcaption,.mission-gallery figcaption,.explore-note,.flight-directory small,.flight-index,.flight-slide figcaption {font-size:.875rem;line-height:1.65}
+.technical-figure figcaption {padding:16px;background:#1d292d;color:#c7d2d4}
+.photo-card img,.photo-lead img {filter:none}
+.photo-card figcaption,.photo-lead figcaption {color:#d0d8d8;padding-block:16px}
+.photo-full img {object-fit:contain!important;transform:none!important}
+.photo-grid.featured .photo-card img {height:320px!important}
+.data-table {font-size:.9375rem}
+.data-table :is(td,th) {font-size:.9375rem;padding:18px}
+.data-table th {background:#283b41;color:#e5ebea}
+.note {background:#1e3036;border-left:2px solid #bb7384;color:#c4d0d3;font-size:1rem}
 .model-stage {color:#20282d;color-scheme:light}
 .model-stage .button {color:#20282d;background:#fff;border-color:#505c63}
 .model-stage .button:hover {background:#d9dfe2;color:#11191e}
 .model-stage .explore-note,.model-stage .model-status {color:#46545e;font-size:.875rem}
+.phase-controls button {font-size:.875rem}
 .phase-controls button[aria-pressed=true],.model-stage>button:not(.button) {background:#9b2040;color:#fff;border-color:#b64d68}
-.mission-systems a:hover,.mission-systems a:focus-visible {background:#edf0ed;color:#182026}
-.skip {background:#182026;color:#fff}
-a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid #f2bdc7;outline-offset:5px}
-.home-coverage {grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
-.home-coverage .coverage-story {grid-column:1/-1;max-width:70ch}
-.home-coverage .social-story {min-width:0}
-.social-embed {max-width:none;overflow:hidden}
-.social-embed iframe {height:540px}
-.instagram-media {width:100%;min-width:0!important;max-width:none!important;margin:0!important;padding:1.25rem;background:#22272b;color:#edf0ed}
-.instagram-media a {color:#f0bcc7;text-decoration:underline}
-.social-fallback {margin:.75rem 0 0;font-size:.875rem;color:#bcc5ca}
-@media(max-width:760px) {.home-coverage {grid-template-columns:1fr}.home-coverage .coverage-story {grid-column:auto}.social-embed iframe {height:520px}}
-
-.church-page .ch-steps li>b {color:#c4cdd1}
+.leader-card {background:#1c2a2f;border-color:#465a61;color:var(--ink)}
+.leader-card p {font-size:.9375rem;color:var(--muted)}
+.leader-initials {background:#30454e;color:#eff2ed}
+.section[style*="background:#e9e7e1"] {background:#1c2a2f!important;color:var(--ink)}
+.section[style*="background:#e9e7e1"] :is(p,li) {color:#c4cdd1}
+.ir-team-section,.ch-systems {color:var(--ink);--ch-accent:#efabb8;--ch-line:#596d73}
+.ir-team-section .ir-label,.ch-systems .ch-label,.ch-system-links a span {color:#efabb8!important}
+.ir-team-section .ir-heading>p:last-child,.ch-systems .ch-section-heading>p:not(.ch-label),.ch-system-copy>p:not(.ch-label),.ch-system-media .ch-figure figcaption {color:#c2ced1}
+.ir-team-section :is(h2,h3,a,.team-duty),.ch-systems :is(h2,h3,a,b) {color:var(--ink)}
+.ch-system-copy li,.ch-systems b,.church-page .ch-steps li>b {color:#c4cdd1}
+.ch-system-copy>p:not(.ch-label),.ir-team-section p,.ir-team-section li {font-size:1rem}
+.ir-section h2,.ch-section h2 {font-size:clamp(2rem,4vw,3.5rem)!important;font-weight:500!important}
+.ch-story-index {display:none}
+.ir-hero h1,.ch-hero h1 {font-size:clamp(3rem,7vw,6rem)!important;line-height:1.05!important;font-weight:500!important}
+.events-introduction .photo-filmstrip {gap:24px}
+.filmstrip-controls button {font-size:.9375rem;min-height:44px}
+.footer-grid a {font-size:.9375rem!important}
+.footer-grid h3,.footer-bottom {font-size:.8125rem}
+footer {background:#0b1214}
+.footer-top h2 {font-size:2rem;font-weight:500}
+.footer-bottom button {font-size:.8125rem;min-height:40px}
+@media(min-width:1600px) {.hero.aerospace-masthead {min-height:0}.aerospace-masthead .home-team-photo img {max-height:750px}}
+@media(max-width:1100px) {.site-header nav {gap:15px}.program-card {grid-template-columns:110px minmax(0,1fr);gap:18px}.program-grid {gap:0 30px}}
+@media(max-width:850px) {
+ .site-header {height:74px}.site-header nav {top:74px;max-height:calc(100svh - 74px);overflow:auto;background:#182326;font-size:1rem!important}
+ .nav-submenu {position:static;width:auto;box-shadow:none;border:0;border-left:1px solid #607277;margin:0 12px 12px;padding:0 18px}
+ .nav-group summary {padding:12px}.mobile-join {font-size:.875rem}.menu-toggle {font-size:.875rem;color:#e9efed}
+ .hero.aerospace-masthead {padding-top:44px;gap:26px;grid-template-columns:1fr 1fr}
+ .aerospace-masthead h1 {font-size:clamp(2.7rem,7.5vw,4rem)!important}
+ .aerospace-masthead .hero-intro {font-size:1rem}.aerospace-masthead .hero-actions {gap:10px}
+ .aerospace-masthead .hero-actions .button {font-size:.875rem;gap:14px}
+ .program-card {grid-template-columns:120px minmax(0,1fr)}.program-grid {grid-template-columns:1fr}
+ .program-card .program-cover {height:110px}.program-card h3 {margin-top:0;max-width:none}
+ .section-head p {max-width:45ch}.home-coverage {gap:30px}
+ .social-embed iframe {height:520px}.sibling-tabs {font-size:.875rem}
+}
+@media(max-width:600px) {
+ .study-bar>span:first-child {display:none}.study-bar a {font-size:.75rem}
+ .site-header .official-logo {width:142px!important;height:46px!important}
+ .hero.aerospace-masthead {grid-template-columns:1fr;padding:38px 6% 0;gap:24px;min-height:0}
+ .aerospace-masthead h1 {font-size:3.6rem!important}.aerospace-masthead .eyebrow {margin-bottom:18px}
+ .aerospace-masthead .hero-intro {max-width:40ch}.hero-brief {padding:0}
+ .hero.aerospace-masthead .home-team-photo {width:calc(100% + 13.64%);margin:0 -6.82%}
+ .aerospace-masthead .home-team-photo figcaption {padding:14px 6%;font-size:.75rem;flex-wrap:wrap;gap:5px}
+ .section {padding-block:56px}.section-head {gap:16px}.section-head h2 {font-size:2.25rem}
+ .program-card {grid-template-columns:90px minmax(0,1fr);gap:18px;padding-block:24px}
+ .program-card .program-cover {height:100px}.program-card h3 {font-size:1.375rem}.program-card p {font-size:.9375rem}
+ .home-coverage {grid-template-columns:1fr}.home-coverage .coverage-story {grid-column:auto;display:block}
+ .home-coverage .coverage-story h3 {font-size:2rem;margin-bottom:20px}.social-story h3 {font-size:1.375rem}
+ .homepage-sponsors {padding-block:28px}.homepage-sponsors h2 {font-size:1.375rem}
+ .page-hero {padding-block:36px}.page-hero h1 {font-size:2.7rem}.page-hero p.intro {font-size:1rem}
+ .data-table {min-width:530px}.technical-figure figcaption {padding:12px;font-size:.8125rem}
+ .mission-card-art {height:280px!important}.mission-specs strong {font-size:1.8rem}
+ .photo-grid.featured .photo-card img {height:280px!important}.footer-bottom {gap:18px}
+ .ir-hero h1,.ch-hero h1 {font-size:2.8rem!important}
+}
