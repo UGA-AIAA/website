@@ -82,7 +82,7 @@ globalThis.UgaPhotos={
     },
     "b-team-workshop": {
       "image": "/assets/photos/beginner/team-workshop.webp",
-      "caption": "Swap ideas. Keep building.",
+      "caption": "Airframe discussion at the workbench.",
       "alt": "Two builders discuss an airframe at the laboratory workbench.",
       "width": 1600,
       "height": 1067,
@@ -155,7 +155,7 @@ globalThis.UgaPhotos={
     },
     "b-launch-field-group": {
       "image": "/assets/photos/beginner/launch-field-group.webp",
-      "caption": "The group with its rockets at the launch field.",
+      "caption": "Launch day",
       "alt": "A group gathers outdoors beside a row of colorful rockets laid on the grass.",
       "width": 1600,
       "height": 900,
@@ -613,10 +613,8 @@ globalThis.UgaPhotos={
         "b-finished-rockets",
         "b-airframe-assembly",
         "b-team-workshop",
-        "b-hands-on-build",
         "b-launch-field-group",
-        "b-launch-rail-preparation",
-        "b-rocket-outdoors"
+        "b-launch-rail-preparation"
       ]
     },
     "/teams/advanced-rocketry/": {
