@@ -3,7 +3,7 @@
  const groups=[...document.querySelectorAll('.nav-group')];
  groups.forEach(g=>g.addEventListener('toggle',()=>{if(g.open)groups.filter(x=>x!==g).forEach(x=>x.open=false)}));
  document.addEventListener('click',e=>{if(!e.target.closest('#navigation'))groups.forEach(g=>g.open=false)});
- document.addEventListener('keydown',e=>{if(e.key==='Escape')groups.forEach(g=>g.open=false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){const active=groups.find(g=>g.open&&g.contains(document.activeElement));groups.forEach(g=>g.open=false);if(active)active.querySelector('summary').focus();}});
  const track=document.querySelector('.events-introduction .photo-filmstrip');
  if(track){
   const controls=document.createElement('div');controls.className='filmstrip-controls';controls.innerHTML='<button type="button" data-prev>Previous</button><button type="button" data-pause aria-pressed="false">Pause photos</button><button type="button" data-next>Next</button>';

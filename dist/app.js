@@ -80,7 +80,13 @@ if(typeof document!=='undefined'){
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){closeMenu();menu.focus();}});
  document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
  const path=location.pathname.replace(/\/?$/,'/');
- const currentNav=[...nav.querySelectorAll('a')].filter(link=>path.startsWith(link.pathname)||link.pathname==='/programs/'&&path.startsWith('/teams/')).sort((a,b)=>b.pathname.length-a.pathname.length)[0];if(currentNav)currentNav.setAttribute('aria-current',currentNav.pathname===path&&!currentNav.hash?'page':'location');
+ const siteBase=document.querySelector('.site-header .brand').pathname;
+ const relativePath=path.slice(siteBase.length-1);
+ const currentNav=[...nav.querySelectorAll('a')].filter(link=>{
+  const target=link.pathname.slice(siteBase.length-1);
+  return target==='/'?relativePath==='/':relativePath.startsWith(target)||target==='/programs/'&&relativePath.startsWith('/teams/');
+ }).sort((a,b)=>b.pathname.length-a.pathname.length)[0];
+ if(currentNav){currentNav.setAttribute('aria-current',currentNav.pathname===path&&!currentNav.hash?'page':'location');currentNav.closest('.nav-group')?.classList.add('nav-current');}
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  let noMotion=reduced.matches;
  function setMotion(off){noMotion=off;document.documentElement.classList.toggle('no-motion',off);}

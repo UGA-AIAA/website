@@ -1,0 +1,39 @@
+/* Compact navigation inspired by UGA SSRL, using AIAA's pages and brand. */
+.study-bar{display:none}
+.site-header{height:80px;padding-inline:6.5%;background:#050505;border-bottom:1px solid #191919;backdrop-filter:none;gap:24px}
+.site-header .brand{flex-shrink:0}
+.site-header .official-logo{width:150px!important;height:46px!important}
+.site-header nav{display:flex;position:static;flex-direction:row;align-items:center;gap:5px;padding:0;background:transparent;border:0;box-shadow:none;overflow:visible;font-size:.8125rem!important}
+.site-header nav>a,.site-header .nav-group summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:9px 13px;border:1px solid transparent;border-radius:999px;color:#bfc0c5;font-family:var(--body);font-size:.8125rem!important;font-weight:500;line-height:1.35;text-decoration:none;white-space:nowrap;transition:color .18s,background .18s,border-color .18s,box-shadow .18s}
+.site-header nav>a:not(.nav-join)::after{display:none}
+.site-header .nav-group summary::after{content:'';display:block;position:static;width:5px;height:5px;margin:0 0 3px 2px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);background:none;transition:transform .18s}
+.site-header nav>a:hover,.site-header .nav-group summary:hover,.site-header .nav-group[open]>summary,.site-header .nav-group.nav-current>summary,.site-header nav>a[aria-current]{color:#fff;background:#26060f;border-color:#ba0c2f;box-shadow:0 0 16px #ba0c2f55}
+.site-header .nav-group[open]>summary::after{transform:translateY(3px) rotate(225deg)}
+.site-header .nav-submenu{top:calc(100% + 4px);left:0;width:245px;padding:8px;background:#08090b;border:1px solid #35363e;border-radius:4px;box-shadow:0 12px 28px #0008;max-height:calc(100svh - 110px);overflow:auto;gap:0}
+.site-header .nav-submenu a{display:block;padding:10px 12px;color:#d4d5db;font-size:.875rem!important;line-height:1.45;border-radius:3px;text-decoration:none}
+.site-header .nav-submenu a:hover,.site-header .nav-submenu a[aria-current]{background:#241019;color:#fff}
+.site-header .nav-submenu .nav-overview{border-bottom:1px solid #29292f;margin-bottom:5px;padding-bottom:13px}
+.site-header .nav-group:last-of-type .nav-submenu{left:auto;right:0}
+.site-header nav .nav-join,.site-header .mobile-join{border:1px solid #fff;border-radius:4px;background:#fff;color:#111;font-weight:700;padding:10px 15px;box-shadow:none;min-height:40px;text-decoration:none}
+.site-header nav .nav-join:hover,.site-header .mobile-join:hover{background:#e7e7e7!important;color:#111;border-color:#e7e7e7;box-shadow:none}
+.site-header a:focus-visible,.site-header summary:focus-visible,.site-header button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.site-header .menu-toggle,.site-header .mobile-join{display:none}
+.chapter-history-nav,.home-chapters{top:80px}
+@media(max-width:1100px){
+ .site-header{height:74px;padding-inline:5%;gap:12px}
+ .site-header .official-logo{width:142px!important;height:44px!important}
+ .site-header .mobile-join{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;margin-right:0;font-size:.8125rem}
+ .site-header .menu-toggle{display:flex;align-items:center;gap:12px;min-height:40px;padding:10px 13px;border:1px solid #55555d;border-radius:999px;background:transparent;color:#eee;font-family:var(--body);font-size:.8125rem;line-height:1.35}
+ .site-header .menu-toggle[aria-expanded=true]{border-color:#ba0c2f;background:#26060f;box-shadow:0 0 16px #ba0c2f55}
+ .site-header .menu-toggle span{font-size:20px;line-height:1;transition:transform .18s}
+ .site-header .menu-toggle[aria-expanded=true] span{transform:rotate(45deg)}
+ .site-header nav{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;align-items:stretch;gap:5px;padding:18px 5% 24px;background:#08090b;border-bottom:1px solid #35363e;max-height:calc(100svh - 74px);overflow:auto;box-shadow:0 15px 25px #0008}
+ .site-header nav.open{display:flex}
+ .site-header nav>a,.site-header .nav-group summary{justify-content:space-between;padding:12px 16px;font-size:.9375rem!important;min-height:46px}
+ .site-header .nav-submenu,.site-header .nav-group:last-of-type .nav-submenu{position:static;width:auto;margin:8px 12px 12px;padding:4px 7px;border:0;border-left:1px solid #54434a;border-radius:0;box-shadow:none;background:transparent;max-height:none;overflow:visible}
+ .site-header .nav-submenu a{padding:11px 14px;font-size:.9375rem!important}
+ .site-header nav .nav-join{display:none}
+ .chapter-history-nav,.home-chapters{top:74px}
+}
+@media(max-width:370px){.site-header{gap:8px;padding-inline:4%}.site-header .official-logo{width:118px!important}.site-header .menu-toggle{gap:8px;padding-inline:10px}.site-header .mobile-join{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){.site-header nav>a,.site-header .nav-group summary,.site-header .nav-group summary::after,.site-header .menu-toggle span{transition:none}}
