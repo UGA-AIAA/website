@@ -110,3 +110,9 @@ globalThis.UgaLeadership = {
     }
   ]
 };
+
+// Academic titles verified against the UGA College of Engineering directory, 2026-12-14.
+UgaLeadership.faculty=[
+ {name:'Dr. R. Benjamin Davis',role:'Interim Chair, School of Environmental, Civil, Agricultural, and Mechanical Engineering',image:'/assets/photos/leadership/faculty-ben-davis.webp',url:'https://engineering.uga.edu/team_member/r-benjamin-davis/'},
+ {name:'Dr. Ramana M. Pidaparti',role:'Professor, UGA College of Engineering',image:'/assets/photos/leadership/faculty-ramana-pidaparti.webp',url:'https://engineering.uga.edu/team_member/ramana-m-pidaparti/'}
+];
