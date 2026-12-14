@@ -653,6 +653,14 @@ globalThis.UgaPhotos={
       "width": 1200,
       "height": 1800,
       "fit": "full"
+    },
+    "argos-gyroscope": {
+      "image": "/assets/models/argos-view.webp",
+      "alt": "ARGOS gyroscope assembly rendered from the team’s STEP CAD file",
+      "caption": "ARGOS gyroscope · CAD assembly",
+      "width": 1200,
+      "height": 1000,
+      "fit": "full"
     }
   },
   "pages": {
@@ -752,7 +760,7 @@ globalThis.UgaPhotos={
     },
     "/teams/capstone/": {
       "photos": [
-        "research-conference-presentation",
+        "argos-gyroscope",
         "updawg-payload",
         "magnolia-airbrakes",
         "cloud-electronics",
@@ -760,7 +768,7 @@ globalThis.UgaPhotos={
         "aiaa-lab-interior"
       ],
       "title": "Capstone experiments",
-      "intro": "Actual payload and avionics hardware, and students sharing their engineering work."
+      "intro": ""
     },
     "/teams/open-projects/": {
       "photos": [
@@ -1046,7 +1054,7 @@ globalThis.UgaPhotos={
     "rc-planes": "rc-planes-3",
     "irec": "magnolia-team",
     "design-build-fly": "dbf-team-driftmier",
-    "capstone": "updawg-payload",
+    "capstone": "argos-gyroscope",
     "open-projects": "aiaa-lab-interior",
     "outreach": "engagement-fair-2"
   }

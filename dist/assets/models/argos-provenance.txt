@@ -1,0 +1,4 @@
+ARGOS gyroscope visual
+Source: Assembly 2.step, supplied by the project
+STEP SHA-256: 00abd426376509d9980f6a46acdde701401839a1850ff2715c79ea816ec3e0ca
+71 source solids. Web mesh simplified for browser delivery; poster rendered from the full CAD assembly. Neutral display colors do not specify materials.
