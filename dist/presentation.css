@@ -14,3 +14,8 @@ body{background:var(--paper);color:var(--ink);font-size:16px;line-height:1.7}.st
 @media(min-width:900px){.hero .home-team-photo{transform:translateY(calc(var(--flight-shift,0px)*.32));transform-origin:50% 54%}}
 @media(prefers-reduced-motion:reduce){.hero .home-team-photo{transform:none}}
 .no-motion .hero .home-team-photo{transform:none}
+
+/* Continuous event photo ribbon, matching the homepage sponsor movement. */
+.events-introduction .photo-filmstrip{scroll-snap-type:none;scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){.events-introduction .event-photo-copy{display:none}}
+.no-motion .events-introduction .event-photo-copy{display:none}
