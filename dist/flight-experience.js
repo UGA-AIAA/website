@@ -20,13 +20,10 @@ if(typeof document!=='undefined'){
   new IntersectionObserver(([entry])=>propArt.classList.toggle('propulsion-in-view',entry.isIntersecting),{threshold:.2}).observe(propArt);
  }
  document.querySelectorAll('.homepage-sponsors').forEach(section=>{
-  const ribbon=section.querySelector('.sponsor-ribbon'),button=section.querySelector('.ribbon-toggle');
-  let visible=false,paused=false;
-  function sync(){ribbon.classList.toggle('ribbon-playing',visible&&!paused&&!noMotion()&&!document.hidden);button.hidden=noMotion();button.textContent=paused?'Play sponsor logos':'Pause sponsor logos';button.setAttribute('aria-pressed',String(paused))}
-  if(!ribbon||!button)return;
-  button.onclick=()=>{paused=!paused;sync()};
+  const ribbon=section.querySelector('.sponsor-ribbon');if(!ribbon)return;
+  let visible=false;
+  function sync(){ribbon.classList.toggle('ribbon-playing',visible&&!noMotion()&&!document.hidden)}
   new IntersectionObserver(es=>{visible=es[0].isIntersecting;sync()}).observe(ribbon);
-  new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
   media.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);sync();
  });
  document.querySelectorAll('.flight-explorer').forEach(section=>{
