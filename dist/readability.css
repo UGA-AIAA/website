@@ -268,3 +268,14 @@ footer {background:#0b1214}
  .instagram-story .social-embed iframe {height:calc(125cqw + 340px)}
  @container(max-width:420px) {.instagram-story .social-embed iframe {height:calc(125cqw + 400px)}}
 }
+
+/* Shared dark canvas keeps adjacent sections visually continuous. */
+main>section,.section,.ir-section,.ch-section,.page-hero{background:var(--paper)!important}
+.homepage-sponsors{--ink:#f1f2ed;--muted:#bac3c4;--line:#3b474a;color:var(--ink);border-color:var(--line)}
+.homepage-sponsors h2 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.subteam-study{color:var(--ink)!important}
+.subteam-study :is(p,dt,.text-link,.subteam-reference){color:var(--muted)!important}
+.subteam-study :is(.subteam-facts>div,.subteam-sections article,.subteam-source){border-color:var(--line)}
+.subteam-study .subteam-number{color:var(--muted)}
+
+.subteam-study .subteam-example-intro .eyebrow{color:var(--muted)!important}
