@@ -573,6 +573,86 @@ globalThis.UgaPhotos={
       "fit": "full",
       "width": 1200,
       "height": 900
+    },
+    "dbf-2020-aircraft": {
+      "image": "/assets/photos/archive/dbf-2020-aircraft.webp",
+      "caption": "2020 DBF aircraft model on the laboratory workbench.",
+      "alt": "2020 DBF aircraft model on the laboratory workbench.",
+      "width": 1050,
+      "height": 1400,
+      "fit": "full"
+    },
+    "alka-2019-nasa-team": {
+      "image": "/assets/photos/archive/alka-2019-nasa-team.webp",
+      "caption": "Student Aerospace Initiative team at NASA during the 2019 Alka Rocket Challenge trip.",
+      "alt": "Student Aerospace Initiative team at NASA during the 2019 Alka Rocket Challenge trip.",
+      "width": 1400,
+      "height": 1050,
+      "fit": "full"
+    },
+    "sai-laboratory-discussion": {
+      "image": "/assets/photos/archive/sai-laboratory-discussion.webp",
+      "caption": "Students meet around a workbench in the aerospace laboratory. Archive photograph.",
+      "alt": "Students meet around a workbench in the aerospace laboratory. Archive photograph.",
+      "width": 960,
+      "height": 720,
+      "fit": "full"
+    },
+    "dbf-exhibition-team": {
+      "image": "/assets/photos/archive/dbf-exhibition-team.webp",
+      "caption": "DBF team with its aircraft at a project exhibition.",
+      "alt": "DBF team with its aircraft at a project exhibition.",
+      "width": 1024,
+      "height": 684,
+      "fit": "full"
+    },
+    "dbf-wing-inspection": {
+      "image": "/assets/photos/archive/dbf-wing-inspection.webp",
+      "caption": "Inspecting the aircraft’s wing and electronics at the exhibition.",
+      "alt": "Inspecting the aircraft’s wing and electronics at the exhibition.",
+      "width": 1024,
+      "height": 768,
+      "fit": "full"
+    },
+    "dbf-award-presentation": {
+      "image": "/assets/photos/archive/dbf-award-presentation.webp",
+      "caption": "DBF team at a College of Engineering award presentation.",
+      "alt": "DBF team at a College of Engineering award presentation.",
+      "width": 1400,
+      "height": 934,
+      "fit": "full"
+    },
+    "b-field-briefing-2024": {
+      "image": "/assets/photos/beginner/field-briefing-2024.webp",
+      "caption": "Launch-day briefing with students and their completed rockets.",
+      "alt": "Launch-day briefing with students and their completed rockets.",
+      "width": 1800,
+      "height": 1013,
+      "fit": "full"
+    },
+    "b-walking-to-rails": {
+      "image": "/assets/photos/beginner/walking-to-launch-rails.webp",
+      "caption": "Students carry completed rockets toward the launch rails.",
+      "alt": "Students carry completed rockets toward the launch rails.",
+      "width": 1286,
+      "height": 857,
+      "fit": "full"
+    },
+    "b-green-rail-check": {
+      "image": "/assets/photos/beginner/green-rocket-rail-check.webp",
+      "caption": "Checking a green-and-white rocket at its launch rail.",
+      "alt": "Checking a green-and-white rocket at its launch rail.",
+      "width": 1200,
+      "height": 1800,
+      "fit": "full"
+    },
+    "b-blue-rail-check": {
+      "image": "/assets/photos/beginner/blue-rocket-rail-check.webp",
+      "caption": "Checking a blue rocket at its launch rail.",
+      "alt": "Checking a blue rocket at its launch rail.",
+      "width": 1200,
+      "height": 1800,
+      "fit": "full"
     }
   },
   "pages": {
@@ -609,12 +689,16 @@ globalThis.UgaPhotos={
         "b-workshop-collaboration",
         "b-fin-alignment",
         "b-centering-ring-fit",
-        "b-epoxy-workshop",
-        "b-finished-rockets",
+        "b-green-rail-check",
+        "b-blue-rail-check",
         "b-airframe-assembly",
         "b-team-workshop",
-        "b-launch-field-group",
-        "b-launch-rail-preparation"
+        "b-field-briefing-2024",
+        "b-walking-to-rails",
+        "b-launch-rail-preparation",
+        "b-epoxy-workshop",
+        "b-finished-rockets",
+        "sai-laboratory-discussion"
       ]
     },
     "/teams/advanced-rocketry/": {
@@ -641,14 +725,15 @@ globalThis.UgaPhotos={
     "/teams/design-build-fly/": {
       "photos": [
         "dbf-team-driftmier",
+        "dbf-2020-aircraft",
+        "dbf-exhibition-team",
+        "dbf-wing-inspection",
+        "dbf-award-presentation",
         "dbf-team-field",
-        "aiaa-lab-interior",
-        "general-meeting-1",
-        "hermeus-industry-tour",
         "rc-planes-3"
       ],
-      "title": "Aircraft design and assembly",
-      "intro": "UGA’s DBF aircraft and team, plus scenes from the wider AIAA aircraft community."
+      "title": "Aircraft, exhibitions and team milestones",
+      "intro": ""
     },
     "/teams/irec/": {
       "photos": [
