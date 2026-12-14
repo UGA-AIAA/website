@@ -22,3 +22,11 @@
 .propulsion-in-view .propulsion-glow{animation:propulsion-light 1.5s ease-out both}
 @keyframes propulsion-light{0%,100%{opacity:0;transform:translateX(-14px)}40%,65%{opacity:.85;transform:translateX(6px)}}
 @media(max-width:670px){.ir-team-entry{grid-template-columns:1fr;scroll-margin-top:7rem}.ir-team-entry figure img{height:auto;max-height:15rem}.ir-team-index{gap:.45rem}}
+
+/* Keep the development illustration centered as its text chapters scroll. */
+@media(min-width:761px){
+ .ir-story-stage{top:var(--ir-story-top,180px);padding-top:0}
+ .ir-story-stage figure>a{height:min(46svh,calc(100svh - 16rem),530px)}
+}
+.ir-chapter-nav{top:80px}
+@media(max-width:1100px){.ir-chapter-nav{top:74px}}
