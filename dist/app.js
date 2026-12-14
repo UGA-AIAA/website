@@ -72,7 +72,12 @@ function designNotes(){return "";}
 function renderPage(path){if(path==='/')return {title:'UGA Aerospace · AIAA at UGA',html:home()};if(path==='/programs/')return {title:'Teams & Projects · UGA Aerospace',html:programHub()};if(path==='/missions/')return {title:'Mission archive · UGA Aerospace',html:missionHub()};if(path==='/join/')return {title:'Join the team · UGA Aerospace',html:joinPage()};if(path==='/events/')return {title:'Events · UGA Aerospace',html:eventsPage()};if(path==='/about/')return {title:'About · UGA Aerospace',html:aboutPage()};if(path==='/support/')return {title:'Support · UGA Aerospace',html:supportPage()};if(path==='/design-notes/')return {title:'Design notes · UGA Aerospace',html:designNotes()};if(resourcePages[path])return {title:resourcePages[path].eyebrow+' · UGA Aerospace',html:resourcePage(resourcePages[path],path)};const p=programs.find(x=>path===`/teams/${x.slug}/`);if(p)return {title:p.name+' · UGA Aerospace',html:programPage(p)};const m=missions.find(x=>path===`/missions/${x.slug}/`);if(m)return {title:m.name+' · UGA Aerospace',html:missionPage(m)};const s=subteams.find(x=>path===`/teams/irec/${x.slug}/`);if(s)return {title:s.name+' · UGA Aerospace',html:subteamPage(s)};throw new Error('Unknown route '+path);}
 const routes=['/','/programs/','/missions/','/join/','/events/','/about/','/support/','/design-notes/',...Object.keys(resourcePages),...programs.filter(p=>!p.href).map(p=>`/teams/${p.slug}/`),...missions.map(m=>`/missions/${m.slug}/`),...subteams.map(s=>`/teams/irec/${s.slug}/`)];
 installUgaContent();
-globalThis.UgaSite={renderPage:path=>/^\/teams\/irec\/[^/]+\/$/.test(path)?renderPage(path):addPagePhotos(renderPage(path),path),routes,aliases};
+// Remove category labels that repeat the heading; retain dates, status and sources.
+function streamlineSectionLabels(html){return html.replace(/<p\b[^>]*class="(?:eyebrow|ir-label|ch-label)"[^>]*>([\s\S]*?)<\/p>\s*(?=<h[1-6]\b)/g,(label,content)=>{
+ const text=content.replace(/<[^>]*>/g,'').trim();
+ return /PROJECT EXAMPLE|\b(?:19|20)\d{2}\b|technical report|technical manuscript|research abstract|previous vehicle research|\/ DEVELOPMENT|\/ ARGOS|\/ ARCHIVED FLIGHT RECORDER/i.test(text)?label:'';
+});}
+globalThis.UgaSite={renderPage:path=>{const page=/^\/teams\/irec\/[^/]+\/$/.test(path)?renderPage(path):addPagePhotos(renderPage(path),path);return {...page,html:streamlineSectionLabels(page.html)};},routes,aliases};
 if(typeof document!=='undefined'){
  const nav=document.querySelector('#navigation'), menu=document.querySelector('.menu-toggle');
  function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}
