@@ -20,13 +20,22 @@
 .chapter-milestone-body{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(2rem,5vw,5rem);padding:0 0 3rem 21%;align-items:start}
 .chapter-milestone-copy p{font-size:1rem;line-height:1.75;color:#3d5961;margin:0 0 1.2rem}
 .chapter-milestone-copy .chapter-lede{font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.6;color:#173039}
-.chapter-milestone-copy .text-link{color:#173039;font-size:1rem}
+.chapter-milestone-copy h2{font-size:1.1rem;line-height:1.4;color:#173039;margin:1.6rem 0 .45rem;letter-spacing:0;font-weight:650}
 .chapter-milestone-body:not(:has(figure)){grid-template-columns:minmax(0,760px)}
 .chapter-milestone figure{margin:0;min-width:0;background:#d5dfda}
 .chapter-milestone figure img{display:block;width:100%;height:auto;max-height:400px;object-fit:contain}
-.chapter-milestone figcaption{padding:.8rem 1rem;font-size:.83rem;line-height:1.5;color:#3d5961}
+.chapter-milestone figcaption{padding:.8rem 1rem;font-size:1.125rem;line-height:1.5;color:#3d5961}
 .chapter-history-source{margin:2rem 0 0;font-size:.85rem;line-height:1.7;color:#3d5961}
 .chapter-history-source a{color:inherit;text-underline-offset:.2em}
 @media(max-width:1000px){.chapter-milestone-body{padding-left:0;grid-template-columns:1fr 1fr}.chapter-history-nav{top:74px}.chapter-milestone{scroll-margin-top:160px}}
 @media(max-width:600px){.chapter-history-hero{padding-bottom:2rem}.chapter-history-nav{margin-inline:-1.25rem;padding-inline:.6rem}.chapter-history-nav a{min-width:4rem;font-size:.9rem;padding:.9rem .4rem}.chapter-milestone summary{grid-template-columns:65px 1fr 22px;gap:.8rem;padding:1.8rem 0}.chapter-milestone-body{grid-template-columns:1fr;gap:1.5rem;padding-bottom:2rem}.chapter-milestone figure img{max-height:420px}.chapter-history-source{font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){.chapter-expand::after{transition:none}}
+
+.chapter-history-sources{margin-top:2rem;border-top:1px solid #a7b4b5;padding-top:1.5rem;max-width:900px;color:#3d5961}
+.chapter-history-sources summary{cursor:pointer;font-size:1.1rem;font-weight:600;padding:.5rem 0}
+.chapter-history-sources p,.chapter-history-sources li{font-size:1rem;line-height:1.7}
+.chapter-history-sources a{color:inherit;text-underline-offset:.2em}
+@media(max-width:600px){.chapter-milestone figcaption{font-size:1rem}.chapter-date{font-size:1.4rem}.chapter-milestone summary{grid-template-columns:80px 1fr 22px}}
+
+.chapter-date-long{font-size:clamp(1.2rem,2.5vw,2.2rem);white-space:nowrap}
+@media(max-width:600px){.chapter-date-long{font-size:1.1rem}}
