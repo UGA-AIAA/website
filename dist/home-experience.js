@@ -15,7 +15,7 @@ if(typeof document!=='undefined'){
  }
  document.querySelectorAll('.instagram-story .social-embed').forEach(box=>{
   const frame=box.querySelector('iframe');if(!frame)return;
-  function fit(){const available=box.clientWidth;if(!available)return;const width=Math.max(326,available),scale=Math.min(1,available/width),height=Math.ceil(width*1.25+420);frame.style.width=width+'px';frame.style.height=height+'px';frame.style.transform='scale('+scale+')';box.style.height=Math.ceil(height*scale)+'px'}
+  function fit(){const available=box.clientWidth;if(!available)return;const width=Math.max(360,available),scale=Math.min(1,available/width),height=Math.ceil(width*1.25+420);frame.style.width=width+'px';frame.style.height=height+'px';frame.style.transform='scale('+scale+')';box.style.height=Math.ceil(height*scale)+'px'}
   if('ResizeObserver'in window)new ResizeObserver(fit).observe(box);else addEventListener('resize',fit,{passive:true});frame.addEventListener('load',fit);fit();
  });
 }
