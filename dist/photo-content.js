@@ -801,8 +801,7 @@ globalThis.UgaPhotos={
         "magnolia-field-carry",
         "magnolia-preparation",
         "magnolia-airbrakes",
-        "magnolia-closeup",
-        "magnolia-crew"
+        "magnolia-closeup"
       ],
       "title": "Magnolia hardware and flight preparation",
       "intro": "The actual vehicle, the crew, and the hardware behind the mission."
