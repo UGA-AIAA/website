@@ -45,3 +45,25 @@
 .capstone-project h3{font-size:1.5rem;margin:18px 0 12px}
 .capstone-project p{color:var(--muted);font-size:1rem;max-width:52ch}
 @media(max-width:600px){.capstone-project-grid{grid-template-columns:1fr}.capstone-project-visual{height:270px}}
+/* Research introductions keep the text above the two authentic project visuals. */
+.payload-visual-hero{position:relative;isolation:isolate;overflow:hidden;min-height:530px;display:flex;align-items:center;background:#101719!important}
+.payload-backdrop{position:absolute;inset:0;z-index:-2;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:25px 5%;gap:6%;opacity:.48;pointer-events:none}
+.payload-backdrop img{width:100%;height:460px;object-fit:contain;filter:grayscale(1);mix-blend-mode:screen}
+.payload-visual-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,17,19,.94),rgba(9,17,19,.72) 58%,rgba(9,17,19,.48))}
+.payload-hero-copy{position:relative;width:100%;max-width:1000px;text-shadow:0 2px 15px #081012}
+.payload-hero-copy h1{font-size:clamp(3rem,6vw,6rem);line-height:1.05}
+.payload-hero-copy .intro{max-width:760px;color:#e0e5e4}
+.capstone-overview .article{max-width:900px}
+.project-year{font-size:.9rem;color:#bbc5c6}
+.project-detail-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:6%;align-items:start}
+.project-detail .article section+section{margin-top:3rem}
+.project-detail-visual{position:sticky;top:125px;display:grid;gap:28px}
+.project-detail-visual>img{width:100%;max-height:550px;object-fit:contain;background:#fff}
+.project-detail-visual .capstone-models{display:block}
+.project-detail-visual .capstone-models>figure+figure{display:none}
+.project-sources{margin:4rem 0 2rem;border-top:1px solid #415053;padding-top:2rem}
+.project-sources li,.dbf-engineering li{margin-bottom:1rem}
+.dbf-engineering .article{max-width:920px}
+.dbf-engineering h3{margin-top:2.5rem}
+.payload-project-links{display:flex;flex-wrap:wrap;gap:22px 40px}
+@media(max-width:700px){.payload-visual-hero{min-height:450px}.payload-backdrop{gap:0;padding:0}.payload-backdrop img{height:360px}.project-detail-layout{grid-template-columns:1fr}.project-detail-visual{position:static;grid-row:1;margin-bottom:2rem}.project-detail-visual>img{max-height:380px}.payload-hero-copy h1{overflow-wrap:anywhere}.capstone-project-grid{grid-template-columns:1fr}}

@@ -1,5 +1,6 @@
 globalThis.UgaPhotos={
   "assets": {
+    "magnolia-celebration": {"image":"/assets/photos/magnolia-celebration.webp","alt":"Magnolia team cheering as they watch their rocket at IREC","caption":"Magnolia at IREC 2026","width":2048,"height":1366,"fit":"full"},
     "b-fin-alignment": {
       "image": "/assets/photos/beginner/fin-alignment.webp",
       "caption": "Fin alignment at the workbench.",
@@ -796,9 +797,8 @@ globalThis.UgaPhotos={
     },
     "/missions/magnolia/": {
       "photos": [
-        "magnolia-launch-team",
+        "magnolia-celebration",
         "magnolia-field-carry",
-        "magnolia-team",
         "magnolia-preparation",
         "magnolia-airbrakes",
         "magnolia-closeup",
